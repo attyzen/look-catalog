@@ -1,0 +1,394 @@
+[
+  {
+    "id": "garment_dress_bohemian_rust_057",
+    "kind": "garment",
+    "slot": "dress",
+    "style": "bohemian",
+    "color": "rust",
+    "name": "Rust wrap maxi",
+    "prompt_en": "rust-colored wrap maxi dress with flutter hem",
+    "tags": [
+      "wardrobe-catalogue",
+      "dress",
+      "maxi",
+      "wrap",
+      "flutter hem",
+      "bohemian"
+    ],
+    "img": "",
+    "thumb": ""
+  },
+  {
+    "id": "garment_dress_bohemian_white_056",
+    "kind": "garment",
+    "slot": "dress",
+    "style": "bohemian",
+    "color": "white",
+    "name": "White maxi dress",
+    "prompt_en": "white tiered cotton maxi dress with embroidery",
+    "tags": [
+      "wardrobe-catalogue",
+      "dress",
+      "maxi dress",
+      "tiered",
+      "cotton",
+      "embroidery",
+      "bohemian",
+      "wardrobe"
+    ],
+    "img": "",
+    "thumb": ""
+  },
+  {
+    "id": "garment_dress_casual_denim_048",
+    "kind": "garment",
+    "slot": "dress",
+    "style": "casual",
+    "color": "denim",
+    "name": "Denim shirt dress",
+    "prompt_en": "medium wash denim shirt dress with belt",
+    "tags": [
+      "wardrobe-catalogue",
+      "dress",
+      "denim",
+      "shirt dress",
+      "belt",
+      "casual",
+      "wardrobe"
+    ],
+    "img": "",
+    "thumb": ""
+  },
+  {
+    "id": "garment_dress_casual_floral_047",
+    "kind": "garment",
+    "slot": "dress",
+    "style": "casual",
+    "color": "floral",
+    "name": "Floral sundress",
+    "prompt_en": "light floral print cotton sundress with thin straps",
+    "tags": [
+      "wardrobe-catalogue",
+      "dress",
+      "sundress",
+      "floral",
+      "cotton",
+      "straps",
+      "casual"
+    ],
+    "img": "/img/e5aff7f8840a.webp",
+    "thumb": "/img/95c42c0235cd.webp"
+  },
+  {
+    "id": "garment_dress_elegant_emerald_052",
+    "kind": "garment",
+    "slot": "dress",
+    "style": "elegant",
+    "color": "emerald",
+    "name": "Emerald gown",
+    "prompt_en": "floor-length emerald green satin evening gown",
+    "tags": [
+      "wardrobe-catalogue",
+      "dress",
+      "gown",
+      "emerald",
+      "satin",
+      "evening",
+      "elegant"
+    ],
+    "img": "",
+    "thumb": ""
+  },
+  {
+    "id": "garment_dress_elegant_gold_053",
+    "kind": "garment",
+    "slot": "dress",
+    "style": "elegant",
+    "color": "gold",
+    "name": "Gold slip dress",
+    "prompt_en": "champagne gold bias-cut slip midi dress",
+    "tags": [
+      "wardrobe-catalogue",
+      "dress",
+      "slip dress",
+      "midi",
+      "gold",
+      "elegant",
+      "bias-cut"
+    ],
+    "img": "",
+    "thumb": ""
+  },
+  {
+    "id": "garment_dress_formal_black_049",
+    "kind": "garment",
+    "slot": "dress",
+    "style": "formal",
+    "color": "black",
+    "name": "Little black dress",
+    "prompt_en": "classic knee-length little black sheath dress",
+    "tags": [
+      "wardrobe-catalogue",
+      "dress",
+      "black",
+      "sheath",
+      "knee-length",
+      "classic"
+    ],
+    "img": "",
+    "thumb": ""
+  },
+  {
+    "id": "garment_dress_formal_navy_051",
+    "kind": "garment",
+    "slot": "dress",
+    "style": "formal",
+    "color": "navy",
+    "name": "Navy wrap dress",
+    "prompt_en": "navy silk wrap dress with flutter sleeves",
+    "tags": [
+      "wardrobe-catalogue",
+      "dress",
+      "navy",
+      "silk",
+      "wrap",
+      "flutter"
+    ],
+    "img": "",
+    "thumb": ""
+  },
+  {
+    "id": "garment_dress_formal_red_050",
+    "kind": "garment",
+    "slot": "dress",
+    "style": "formal",
+    "color": "red",
+    "name": "Red cocktail dress",
+    "prompt_en": "structured red satin cocktail dress",
+    "tags": [
+      "wardrobe-catalogue",
+      "dress",
+      "cocktail",
+      "satin",
+      "red",
+      "formal",
+      "wardrobe"
+    ],
+    "img": "",
+    "thumb": ""
+  },
+  {
+    "id": "garment_dress_minimal_beige_062",
+    "kind": "garment",
+    "slot": "dress",
+    "style": "minimal",
+    "color": "beige",
+    "name": "Beige column dress",
+    "prompt_en": "beige minimalist column midi dress",
+    "tags": [
+      "wardrobe-catalogue",
+      "dress",
+      "beige",
+      "minimalist",
+      "column",
+      "midi",
+      "wardrobe"
+    ],
+    "img": "",
+    "thumb": ""
+  },
+  {
+    "id": "garment_dress_minimal_black_063",
+    "kind": "garment",
+    "slot": "dress",
+    "style": "minimal",
+    "color": "black",
+    "name": "Black slip midi",
+    "prompt_en": "black silk slip midi dress",
+    "tags": [
+      "wardrobe-catalogue",
+      "dress",
+      "slip",
+      "midi",
+      "silk",
+      "black",
+      "minimal"
+    ],
+    "img": "",
+    "thumb": ""
+  },
+  {
+    "id": "garment_dress_party_silver_066",
+    "kind": "garment",
+    "slot": "dress",
+    "style": "party",
+    "color": "silver",
+    "name": "Silver sequin mini",
+    "prompt_en": "silver sequin sleeveless mini party dress",
+    "tags": [
+      "wardrobe-catalogue",
+      "dress",
+      "sequin",
+      "mini",
+      "sleeveless",
+      "party",
+      "silver"
+    ],
+    "img": "",
+    "thumb": ""
+  },
+  {
+    "id": "garment_dress_preppy_coral_064",
+    "kind": "garment",
+    "slot": "dress",
+    "style": "preppy",
+    "color": "coral",
+    "name": "Coral fit-and-flare",
+    "prompt_en": "coral cotton fit-and-flare dress with cap sleeves",
+    "tags": [
+      "wardrobe-catalogue",
+      "dress",
+      "coral",
+      "cotton",
+      "cap sleeves",
+      "fit-and-flare"
+    ],
+    "img": "",
+    "thumb": ""
+  },
+  {
+    "id": "garment_dress_romantic_blush_054",
+    "kind": "garment",
+    "slot": "dress",
+    "style": "romantic",
+    "color": "blush",
+    "name": "Blush tulle dress",
+    "prompt_en": "blush pink tulle midi dress with fitted bodice",
+    "tags": [
+      "wardrobe-catalogue",
+      "dress",
+      "tulle",
+      "midi",
+      "blush",
+      "romantic"
+    ],
+    "img": "",
+    "thumb": ""
+  },
+  {
+    "id": "garment_dress_romantic_lavender_055",
+    "kind": "garment",
+    "slot": "dress",
+    "style": "romantic",
+    "color": "lavender",
+    "name": "Lavender lace dress",
+    "prompt_en": "lavender floral lace fit-and-flare dress",
+    "tags": [
+      "wardrobe-catalogue",
+      "dress",
+      "lace",
+      "floral",
+      "fit-and-flare",
+      "wardrobe"
+    ],
+    "img": "",
+    "thumb": ""
+  },
+  {
+    "id": "garment_dress_sporty_navy_059",
+    "kind": "garment",
+    "slot": "dress",
+    "style": "sporty",
+    "color": "navy",
+    "name": "Navy tennis dress",
+    "prompt_en": "navy athletic tennis dress with white trim",
+    "tags": [
+      "wardrobe-catalogue",
+      "dress",
+      "tennis",
+      "athletic",
+      "navy",
+      "white",
+      "sporty"
+    ],
+    "img": "",
+    "thumb": ""
+  },
+  {
+    "id": "garment_dress_streetwear_black_058",
+    "kind": "garment",
+    "slot": "dress",
+    "style": "streetwear",
+    "color": "black",
+    "name": "Black T-shirt dress",
+    "prompt_en": "oversized black cotton T-shirt dress",
+    "tags": [
+      "wardrobe-catalogue",
+      "dress",
+      "t-shirt",
+      "oversized",
+      "cotton",
+      "black",
+      "wardrobe"
+    ],
+    "img": "",
+    "thumb": ""
+  },
+  {
+    "id": "garment_dress_vintage_mint_061",
+    "kind": "garment",
+    "slot": "dress",
+    "style": "vintage",
+    "color": "mint",
+    "name": "Mint shirtwaist dress",
+    "prompt_en": "mint green cotton shirtwaist dress with full skirt",
+    "tags": [
+      "wardrobe-catalogue",
+      "dress",
+      "mint",
+      "shirtwaist",
+      "cotton",
+      "full skirt"
+    ],
+    "img": "",
+    "thumb": ""
+  },
+  {
+    "id": "garment_dress_vintage_polka_060",
+    "kind": "garment",
+    "slot": "dress",
+    "style": "vintage",
+    "color": "polka",
+    "name": "Polka dot dress",
+    "prompt_en": "navy dress with white polka dots and sweetheart neckline",
+    "tags": [
+      "wardrobe-catalogue",
+      "dress",
+      "polka dot",
+      "sweetheart",
+      "navy",
+      "vintage"
+    ],
+    "img": "",
+    "thumb": ""
+  },
+  {
+    "id": "garment_dress_work_gray_065",
+    "kind": "garment",
+    "slot": "dress",
+    "style": "work",
+    "color": "gray",
+    "name": "Gray sheath dress",
+    "prompt_en": "gray tailored sheath dress for office",
+    "tags": [
+      "wardrobe-catalogue",
+      "dress",
+      "sheath",
+      "office",
+      "tailored",
+      "work"
+    ],
+    "img": "",
+    "thumb": ""
+  }
+]

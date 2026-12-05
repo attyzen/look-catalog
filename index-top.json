@@ -1,0 +1,531 @@
+[
+  {
+    "id": "garment_top_bohemian_rust_016",
+    "kind": "garment",
+    "slot": "top",
+    "style": "bohemian",
+    "color": "rust",
+    "name": "Rust off-shoulder top",
+    "prompt_en": "rust-colored off-shoulder peasant top",
+    "tags": [
+      "wardrobe-catalogue",
+      "top",
+      "rust",
+      "off-shoulder",
+      "peasant",
+      "bohemian"
+    ],
+    "img": "/img/a543a8909d18.webp",
+    "thumb": "/img/8028a50718f8.webp"
+  },
+  {
+    "id": "garment_top_bohemian_white_015",
+    "kind": "garment",
+    "slot": "top",
+    "style": "bohemian",
+    "color": "white",
+    "name": "White lace peasant top",
+    "prompt_en": "white embroidered lace peasant blouse with bell sleeves",
+    "tags": [
+      "wardrobe-catalogue",
+      "top",
+      "lace",
+      "peasant",
+      "blouse",
+      "embroidered",
+      "bell sleeves"
+    ],
+    "img": "/img/7ec8a2ae6c49.webp",
+    "thumb": "/img/b8acda6bb05e.webp"
+  },
+  {
+    "id": "garment_top_casual_beige_004",
+    "kind": "garment",
+    "slot": "top",
+    "style": "casual",
+    "color": "beige",
+    "name": "Beige linen shirt",
+    "prompt_en": "beige lightweight linen button-down shirt, sleeves rolled",
+    "tags": [
+      "wardrobe-catalogue",
+      "top",
+      "linen",
+      "shirt",
+      "button-down",
+      "rolled sleeves",
+      "wardrobe"
+    ],
+    "img": "/img/5722ffe0d083.webp",
+    "thumb": "/img/cec19fec1e26.webp"
+  },
+  {
+    "id": "garment_top_casual_black_001",
+    "kind": "garment",
+    "slot": "top",
+    "style": "casual",
+    "color": "black",
+    "name": "Black fitted tee",
+    "prompt_en": "black fitted cotton t-shirt with short sleeves",
+    "tags": [
+      "wardrobe-catalogue",
+      "top",
+      "tee",
+      "t-shirt",
+      "fitted",
+      "cotton",
+      "black"
+    ],
+    "img": "/img/b8a66410e12c.webp",
+    "thumb": "/img/3a549d26f0b6.webp"
+  },
+  {
+    "id": "garment_top_casual_gray_003",
+    "kind": "garment",
+    "slot": "top",
+    "style": "casual",
+    "color": "gray",
+    "name": "Heather gray tee",
+    "prompt_en": "heather gray jersey t-shirt",
+    "tags": [
+      "wardrobe-catalogue",
+      "top",
+      "tee",
+      "t-shirt",
+      "jersey",
+      "heather",
+      "gray",
+      "wardrobe"
+    ],
+    "img": "/img/9236581db9d6.webp",
+    "thumb": "/img/63938e716b52.webp"
+  },
+  {
+    "id": "garment_top_casual_navy_002",
+    "kind": "garment",
+    "slot": "top",
+    "style": "casual",
+    "color": "navy",
+    "name": "Navy stripe tee",
+    "prompt_en": "navy and white horizontal stripe cotton t-shirt",
+    "tags": [
+      "wardrobe-catalogue",
+      "top",
+      "t-shirt",
+      "navy",
+      "stripe",
+      "casual"
+    ],
+    "img": "/img/492367a38f60.webp",
+    "thumb": "/img/fab5c9a7dcdb.webp"
+  },
+  {
+    "id": "garment_top_casual_white_000",
+    "kind": "garment",
+    "slot": "top",
+    "style": "casual",
+    "color": "white",
+    "name": "White crew-neck tee",
+    "prompt_en": "plain white cotton crew-neck t-shirt, relaxed fit",
+    "tags": [
+      "wardrobe-catalogue",
+      "top",
+      "tee",
+      "t-shirt",
+      "crew-neck",
+      "white",
+      "casual"
+    ],
+    "img": "/img/ba13bb0b810f.webp",
+    "thumb": "/img/7446a6fc2c3d.webp"
+  },
+  {
+    "id": "garment_top_elegant_champagne_018",
+    "kind": "garment",
+    "slot": "top",
+    "style": "elegant",
+    "color": "champagne",
+    "name": "Champagne cowl blouse",
+    "prompt_en": "champagne silk cowl-neck blouse",
+    "tags": [
+      "wardrobe-catalogue",
+      "top",
+      "blouse",
+      "cowl-neck",
+      "silk",
+      "champagne",
+      "elegant"
+    ],
+    "img": "/img/067b2fe685e0.webp",
+    "thumb": "/img/a532cbc65b91.webp"
+  },
+  {
+    "id": "garment_top_elegant_emerald_017",
+    "kind": "garment",
+    "slot": "top",
+    "style": "elegant",
+    "color": "emerald",
+    "name": "Emerald satin camisole",
+    "prompt_en": "emerald green satin camisole with thin straps",
+    "tags": [
+      "wardrobe-catalogue",
+      "top",
+      "camisole",
+      "satin",
+      "emerald",
+      "thin straps"
+    ],
+    "img": "/img/8489ac2b9a77.webp",
+    "thumb": "/img/0ac7ea14c848.webp"
+  },
+  {
+    "id": "garment_top_formal_black_007",
+    "kind": "garment",
+    "slot": "top",
+    "style": "formal",
+    "color": "black",
+    "name": "Black silk blouse",
+    "prompt_en": "black silk blouse with subtle sheen and long sleeves",
+    "tags": [
+      "wardrobe-catalogue",
+      "top",
+      "blouse",
+      "silk",
+      "sheen",
+      "long sleeves"
+    ],
+    "img": "/img/5b0f5737d284.webp",
+    "thumb": "/img/2130a2b8a9c1.webp"
+  },
+  {
+    "id": "garment_top_formal_light_blue_006",
+    "kind": "garment",
+    "slot": "top",
+    "style": "formal",
+    "color": "light_blue",
+    "name": "Light blue dress shirt",
+    "prompt_en": "light blue cotton dress shirt, tailored fit",
+    "tags": [
+      "wardrobe-catalogue",
+      "top",
+      "dress shirt",
+      "cotton",
+      "tailored",
+      "wardrobe"
+    ],
+    "img": "/img/fbd25a3399ee.webp",
+    "thumb": "/img/20ea33faadef.webp"
+  },
+  {
+    "id": "garment_top_formal_white_005",
+    "kind": "garment",
+    "slot": "top",
+    "style": "formal",
+    "color": "white",
+    "name": "White oxford shirt",
+    "prompt_en": "crisp white oxford cotton dress shirt, buttoned collar",
+    "tags": [
+      "wardrobe-catalogue",
+      "top",
+      "shirt",
+      "oxford",
+      "white",
+      "buttoned",
+      "dress"
+    ],
+    "img": "/img/6fdf69ac3e38.webp",
+    "thumb": "/img/60de41c0de7d.webp"
+  },
+  {
+    "id": "garment_top_minimal_black_023",
+    "kind": "garment",
+    "slot": "top",
+    "style": "minimal",
+    "color": "black",
+    "name": "Black bodysuit",
+    "prompt_en": "black matte jersey bodysuit with square neckline",
+    "tags": [
+      "wardrobe-catalogue",
+      "top",
+      "bodysuit",
+      "black",
+      "jersey",
+      "square neckline",
+      "minimal",
+      "wardrobe"
+    ],
+    "img": "/img/f5cf3ee4fcd3.webp",
+    "thumb": "/img/fa1e73480422.webp"
+  },
+  {
+    "id": "garment_top_minimal_white_024",
+    "kind": "garment",
+    "slot": "top",
+    "style": "minimal",
+    "color": "white",
+    "name": "White tank bodysuit",
+    "prompt_en": "white fitted tank bodysuit",
+    "tags": [
+      "wardrobe-catalogue",
+      "top",
+      "bodysuit",
+      "tank",
+      "white",
+      "fitted",
+      "wardrobe"
+    ],
+    "img": "/img/d2f2358dd016.webp",
+    "thumb": "/img/e8e1132e47f3.webp"
+  },
+  {
+    "id": "garment_top_preppy_cream_012",
+    "kind": "garment",
+    "slot": "top",
+    "style": "preppy",
+    "color": "cream",
+    "name": "Cream turtleneck",
+    "prompt_en": "cream fine-knit turtleneck sweater",
+    "tags": [
+      "wardrobe-catalogue",
+      "top",
+      "turtleneck",
+      "sweater",
+      "cream",
+      "wardrobe"
+    ],
+    "img": "/img/678df000686c.webp",
+    "thumb": "/img/372ea28c13bb.webp"
+  },
+  {
+    "id": "garment_top_preppy_navy_011",
+    "kind": "garment",
+    "slot": "top",
+    "style": "preppy",
+    "color": "navy",
+    "name": "Navy cable-knit sweater",
+    "prompt_en": "navy cable-knit wool sweater",
+    "tags": [
+      "wardrobe-catalogue",
+      "top",
+      "sweater",
+      "cable-knit",
+      "navy",
+      "wardrobe"
+    ],
+    "img": "/img/3a038bbd7862.webp",
+    "thumb": "/img/1b5d944c2818.webp"
+  },
+  {
+    "id": "garment_top_romantic_blush_021",
+    "kind": "garment",
+    "slot": "top",
+    "style": "romantic",
+    "color": "blush",
+    "name": "Blush puff-sleeve blouse",
+    "prompt_en": "blush pink cotton blouse with puff sleeves",
+    "tags": [
+      "wardrobe-catalogue",
+      "top",
+      "blouse",
+      "puff-sleeve",
+      "cotton",
+      "romantic"
+    ],
+    "img": "/img/ce16f22a8ae5.webp",
+    "thumb": "/img/b42ffa29f5f6.webp"
+  },
+  {
+    "id": "garment_top_romantic_ivory_022",
+    "kind": "garment",
+    "slot": "top",
+    "style": "romantic",
+    "color": "ivory",
+    "name": "Ivory lace top",
+    "prompt_en": "ivory floral lace overlay top",
+    "tags": [
+      "wardrobe-catalogue",
+      "top",
+      "lace",
+      "ivory",
+      "floral",
+      "romantic"
+    ],
+    "img": "/img/e3fc6c3036c2.webp",
+    "thumb": "/img/e8763af37cb4.webp"
+  },
+  {
+    "id": "garment_top_sporty_black_014",
+    "kind": "garment",
+    "slot": "top",
+    "style": "sporty",
+    "color": "black",
+    "name": "Black sports bra top",
+    "prompt_en": "black fitted sports crop top",
+    "tags": [
+      "wardrobe-catalogue",
+      "top",
+      "sports bra",
+      "crop top",
+      "black",
+      "wardrobe"
+    ],
+    "img": "/img/d5b68b7704c7.webp",
+    "thumb": "/img/4714b07bbe25.webp"
+  },
+  {
+    "id": "garment_top_sporty_white_013",
+    "kind": "garment",
+    "slot": "top",
+    "style": "sporty",
+    "color": "white",
+    "name": "White athletic tank",
+    "prompt_en": "white moisture-wicking athletic tank top",
+    "tags": [
+      "wardrobe-catalogue",
+      "top",
+      "tank",
+      "athletic",
+      "moisture-wicking",
+      "wardrobe"
+    ],
+    "img": "/img/1b1aa78e3916.webp",
+    "thumb": "/img/4c76258bf9e4.webp"
+  },
+  {
+    "id": "garment_top_streetwear_black_008",
+    "kind": "garment",
+    "slot": "top",
+    "style": "streetwear",
+    "color": "black",
+    "name": "Black oversized hoodie",
+    "prompt_en": "black oversized cotton hoodie with kangaroo pocket",
+    "tags": [
+      "wardrobe-catalogue",
+      "top",
+      "hoodie",
+      "oversized",
+      "cotton",
+      "kangaroo",
+      "pocket"
+    ],
+    "img": "/img/51da522e8bac.webp",
+    "thumb": "/img/df82f7906644.webp"
+  },
+  {
+    "id": "garment_top_streetwear_gray_009",
+    "kind": "garment",
+    "slot": "top",
+    "style": "streetwear",
+    "color": "gray",
+    "name": "Charcoal zip hoodie",
+    "prompt_en": "charcoal gray zip-front hoodie",
+    "tags": [
+      "wardrobe-catalogue",
+      "top",
+      "hoodie",
+      "zip-front",
+      "charcoal",
+      "gray",
+      "wardrobe"
+    ],
+    "img": "/img/9812397aec06.webp",
+    "thumb": "/img/e7436d6a6928.webp"
+  },
+  {
+    "id": "garment_top_streetwear_red_010",
+    "kind": "garment",
+    "slot": "top",
+    "style": "streetwear",
+    "color": "red",
+    "name": "Red graphic sweatshirt",
+    "prompt_en": "red crew-neck sweatshirt with minimal chest print",
+    "tags": [
+      "wardrobe-catalogue",
+      "top",
+      "sweatshirt",
+      "red",
+      "graphic",
+      "crew-neck"
+    ],
+    "img": "/img/41c304b5b90a.webp",
+    "thumb": "/img/83401dc7fb18.webp"
+  },
+  {
+    "id": "garment_top_vintage_burgundy_026",
+    "kind": "garment",
+    "slot": "top",
+    "style": "vintage",
+    "color": "burgundy",
+    "name": "Burgundy cardigan",
+    "prompt_en": "burgundy wool button cardigan",
+    "tags": [
+      "wardrobe-catalogue",
+      "top",
+      "cardigan",
+      "wool",
+      "button",
+      "burgundy",
+      "vintage",
+      "wardrobe"
+    ],
+    "img": "/img/9610722e97fb.webp",
+    "thumb": "/img/116589dfeaf0.webp"
+  },
+  {
+    "id": "garment_top_vintage_mustard_025",
+    "kind": "garment",
+    "slot": "top",
+    "style": "vintage",
+    "color": "mustard",
+    "name": "Mustard knit vest",
+    "prompt_en": "mustard yellow vintage knit sweater vest over white tee",
+    "tags": [
+      "wardrobe-catalogue",
+      "top",
+      "vest",
+      "sweater",
+      "knit",
+      "mustard",
+      "vintage"
+    ],
+    "img": "/img/c34587d80d99.webp",
+    "thumb": "/img/15cb920a4983.webp"
+  },
+  {
+    "id": "garment_top_workwear_denim_019",
+    "kind": "garment",
+    "slot": "top",
+    "style": "workwear",
+    "color": "denim",
+    "name": "Denim chambray shirt",
+    "prompt_en": "medium wash denim chambray work shirt",
+    "tags": [
+      "wardrobe-catalogue",
+      "top",
+      "denim",
+      "chambray",
+      "shirt",
+      "workwear"
+    ],
+    "img": "/img/3dd392f5babb.webp",
+    "thumb": "/img/b55daef14c2d.webp"
+  },
+  {
+    "id": "garment_top_workwear_olive_020",
+    "kind": "garment",
+    "slot": "top",
+    "style": "workwear",
+    "color": "olive",
+    "name": "Olive utility shirt",
+    "prompt_en": "olive green utility shirt with chest pockets",
+    "tags": [
+      "wardrobe-catalogue",
+      "top",
+      "utility",
+      "shirt",
+      "chest pockets",
+      "olive"
+    ],
+    "img": "/img/9ba0bb1a8305.webp",
+    "thumb": "/img/5b7cfa79d529.webp"
+  }
+]

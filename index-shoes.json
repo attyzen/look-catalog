@@ -1,0 +1,383 @@
+[
+  {
+    "id": "garment_shoes_bohemian_brown_100",
+    "kind": "garment",
+    "slot": "shoes",
+    "style": "bohemian",
+    "color": "brown",
+    "name": "Brown fringe boots",
+    "prompt_en": "brown suede ankle boots with fringe detail",
+    "tags": [
+      "wardrobe-catalogue",
+      "shoes",
+      "boots",
+      "suede",
+      "fringe",
+      "ankle"
+    ],
+    "img": "",
+    "thumb": ""
+  },
+  {
+    "id": "garment_shoes_bohemian_tan_099",
+    "kind": "garment",
+    "slot": "shoes",
+    "style": "bohemian",
+    "color": "tan",
+    "name": "Tan gladiator sandals",
+    "prompt_en": "tan leather gladiator flat sandals",
+    "tags": [
+      "wardrobe-catalogue",
+      "shoes",
+      "sandals",
+      "gladiator",
+      "leather",
+      "tan"
+    ],
+    "img": "",
+    "thumb": ""
+  },
+  {
+    "id": "garment_shoes_casual_black_088",
+    "kind": "garment",
+    "slot": "shoes",
+    "style": "casual",
+    "color": "black",
+    "name": "Black canvas sneakers",
+    "prompt_en": "black canvas low-top sneakers",
+    "tags": [
+      "wardrobe-catalogue",
+      "shoes",
+      "sneakers",
+      "canvas",
+      "low-top",
+      "black"
+    ],
+    "img": "",
+    "thumb": ""
+  },
+  {
+    "id": "garment_shoes_casual_white_087",
+    "kind": "garment",
+    "slot": "shoes",
+    "style": "casual",
+    "color": "white",
+    "name": "White sneakers",
+    "prompt_en": "clean white leather low-top sneakers",
+    "tags": [
+      "wardrobe-catalogue",
+      "shoes",
+      "sneakers",
+      "white",
+      "leather",
+      "low-top"
+    ],
+    "img": "",
+    "thumb": ""
+  },
+  {
+    "id": "garment_shoes_elegant_black_098",
+    "kind": "garment",
+    "slot": "shoes",
+    "style": "elegant",
+    "color": "black",
+    "name": "Black ankle boots",
+    "prompt_en": "black suede pointed ankle boots with stiletto heel",
+    "tags": [
+      "wardrobe-catalogue",
+      "shoes",
+      "boots",
+      "suede",
+      "ankle",
+      "stiletto"
+    ],
+    "img": "",
+    "thumb": ""
+  },
+  {
+    "id": "garment_shoes_elegant_silver_097",
+    "kind": "garment",
+    "slot": "shoes",
+    "style": "elegant",
+    "color": "silver",
+    "name": "Silver strappy heels",
+    "prompt_en": "silver metallic strappy high-heel sandals",
+    "tags": [
+      "wardrobe-catalogue",
+      "shoes",
+      "heels",
+      "strappy",
+      "silver",
+      "metallic"
+    ],
+    "img": "",
+    "thumb": ""
+  },
+  {
+    "id": "garment_shoes_formal_black_089",
+    "kind": "garment",
+    "slot": "shoes",
+    "style": "formal",
+    "color": "black",
+    "name": "Black pumps",
+    "prompt_en": "black patent leather pointed-toe pumps",
+    "tags": [
+      "wardrobe-catalogue",
+      "shoes",
+      "pumps",
+      "patent",
+      "leather",
+      "formal"
+    ],
+    "img": "",
+    "thumb": ""
+  },
+  {
+    "id": "garment_shoes_formal_nude_090",
+    "kind": "garment",
+    "slot": "shoes",
+    "style": "formal",
+    "color": "nude",
+    "name": "Nude stilettos",
+    "prompt_en": "nude beige suede stiletto heels",
+    "tags": [
+      "wardrobe-catalogue",
+      "shoes",
+      "stilettos",
+      "suede",
+      "heels",
+      "nude"
+    ],
+    "img": "",
+    "thumb": ""
+  },
+  {
+    "id": "garment_shoes_minimal_white_101",
+    "kind": "garment",
+    "slot": "shoes",
+    "style": "minimal",
+    "color": "white",
+    "name": "White mules",
+    "prompt_en": "white leather slip-on mule heels",
+    "tags": [
+      "wardrobe-catalogue",
+      "shoes",
+      "mules",
+      "leather",
+      "white",
+      "slip-on"
+    ],
+    "img": "",
+    "thumb": ""
+  },
+  {
+    "id": "garment_shoes_preppy_brown_093",
+    "kind": "garment",
+    "slot": "shoes",
+    "style": "preppy",
+    "color": "brown",
+    "name": "Brown loafers",
+    "prompt_en": "brown polished leather penny loafers",
+    "tags": [
+      "wardrobe-catalogue",
+      "shoes",
+      "loafers",
+      "brown",
+      "leather",
+      "preppy"
+    ],
+    "img": "",
+    "thumb": ""
+  },
+  {
+    "id": "garment_shoes_preppy_navy_094",
+    "kind": "garment",
+    "slot": "shoes",
+    "style": "preppy",
+    "color": "navy",
+    "name": "Navy boat shoes",
+    "prompt_en": "navy canvas boat shoes with white soles",
+    "tags": [
+      "wardrobe-catalogue",
+      "shoes",
+      "boat shoes",
+      "navy",
+      "canvas",
+      "preppy"
+    ],
+    "img": "",
+    "thumb": ""
+  },
+  {
+    "id": "garment_shoes_rain_black_104",
+    "kind": "garment",
+    "slot": "shoes",
+    "style": "rain",
+    "color": "black",
+    "name": "Black rain boots",
+    "prompt_en": "black rubber knee-high rain boots",
+    "tags": [
+      "wardrobe-catalogue",
+      "shoes",
+      "rain boots",
+      "knee-high",
+      "rubber",
+      "wardrobe"
+    ],
+    "img": "",
+    "thumb": ""
+  },
+  {
+    "id": "garment_shoes_romantic_blush_103",
+    "kind": "garment",
+    "slot": "shoes",
+    "style": "romantic",
+    "color": "blush",
+    "name": "Blush ballet flats",
+    "prompt_en": "blush pink satin ballet flats with bow",
+    "tags": [
+      "wardrobe-catalogue",
+      "shoes",
+      "ballet flats",
+      "satin",
+      "bow",
+      "blush"
+    ],
+    "img": "",
+    "thumb": ""
+  },
+  {
+    "id": "garment_shoes_sporty_neon_095",
+    "kind": "garment",
+    "slot": "shoes",
+    "style": "sporty",
+    "color": "neon",
+    "name": "Neon running shoes",
+    "prompt_en": "neon pink and gray lightweight running shoes",
+    "tags": [
+      "wardrobe-catalogue",
+      "shoes",
+      "running",
+      "neon",
+      "pink",
+      "gray"
+    ],
+    "img": "",
+    "thumb": ""
+  },
+  {
+    "id": "garment_shoes_sporty_white_096",
+    "kind": "garment",
+    "slot": "shoes",
+    "style": "sporty",
+    "color": "white",
+    "name": "White trainers",
+    "prompt_en": "white mesh cross-training shoes",
+    "tags": [
+      "wardrobe-catalogue",
+      "shoes",
+      "trainers",
+      "mesh",
+      "cross-training",
+      "white"
+    ],
+    "img": "",
+    "thumb": ""
+  },
+  {
+    "id": "garment_shoes_streetwear_black_092",
+    "kind": "garment",
+    "slot": "shoes",
+    "style": "streetwear",
+    "color": "black",
+    "name": "Black combat boots",
+    "prompt_en": "black lace-up leather combat boots",
+    "tags": [
+      "wardrobe-catalogue",
+      "shoes",
+      "combat",
+      "boots",
+      "lace-up",
+      "leather"
+    ],
+    "img": "",
+    "thumb": ""
+  },
+  {
+    "id": "garment_shoes_streetwear_white_091",
+    "kind": "garment",
+    "slot": "shoes",
+    "style": "streetwear",
+    "color": "white",
+    "name": "Chunky white trainers",
+    "prompt_en": "white chunky sole fashion trainers",
+    "tags": [
+      "wardrobe-catalogue",
+      "shoes",
+      "trainers",
+      "chunky",
+      "fashion",
+      "white"
+    ],
+    "img": "",
+    "thumb": ""
+  },
+  {
+    "id": "garment_shoes_summer_woven_105",
+    "kind": "garment",
+    "slot": "shoes",
+    "style": "summer",
+    "color": "woven",
+    "name": "Woven espadrilles",
+    "prompt_en": "natural woven wedge espadrille sandals",
+    "tags": [
+      "wardrobe-catalogue",
+      "shoes",
+      "espadrilles",
+      "sandals",
+      "woven",
+      "summer"
+    ],
+    "img": "",
+    "thumb": ""
+  },
+  {
+    "id": "garment_shoes_vintage_oxblood_102",
+    "kind": "garment",
+    "slot": "shoes",
+    "style": "vintage",
+    "color": "oxblood",
+    "name": "Oxblood brogues",
+    "prompt_en": "oxblood leather wingtip brogues",
+    "tags": [
+      "wardrobe-catalogue",
+      "shoes",
+      "brogues",
+      "wingtip",
+      "leather",
+      "oxblood"
+    ],
+    "img": "",
+    "thumb": ""
+  },
+  {
+    "id": "garment_shoes_winter_gray_106",
+    "kind": "garment",
+    "slot": "shoes",
+    "style": "winter",
+    "color": "gray",
+    "name": "Gray snow boots",
+    "prompt_en": "gray insulated lace-up snow boots",
+    "tags": [
+      "wardrobe-catalogue",
+      "shoes",
+      "snow boots",
+      "winter",
+      "gray",
+      "insulated",
+      "lace-up"
+    ],
+    "img": "",
+    "thumb": ""
+  }
+]

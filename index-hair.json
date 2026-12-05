@@ -1,0 +1,483 @@
+[
+  {
+    "id": "hair_hair_bohemian_blonde_144",
+    "kind": "hair",
+    "slot": "hair",
+    "style": "bohemian",
+    "color": "blonde",
+    "name": "Festival braids",
+    "prompt_en": "blonde hair with small braids and loose waves",
+    "tags": [
+      "wardrobe-catalogue",
+      "hair",
+      "festival",
+      "braids",
+      "blonde",
+      "waves"
+    ],
+    "img": "",
+    "thumb": ""
+  },
+  {
+    "id": "hair_hair_bohemian_dark_143",
+    "kind": "hair",
+    "slot": "hair",
+    "style": "bohemian",
+    "color": "dark",
+    "name": "Boho crown braid",
+    "prompt_en": "dark hair in a loose crown braid with wisps",
+    "tags": [
+      "wardrobe-catalogue",
+      "hair",
+      "boho",
+      "crown",
+      "braid",
+      "dark",
+      "wisps"
+    ],
+    "img": "",
+    "thumb": ""
+  },
+  {
+    "id": "hair_hair_casual_black_131",
+    "kind": "hair",
+    "slot": "hair",
+    "style": "casual",
+    "color": "black",
+    "name": "Messy black bun",
+    "prompt_en": "casual messy high black bun with loose strands",
+    "tags": [
+      "wardrobe-catalogue",
+      "hair",
+      "messy",
+      "bun",
+      "black",
+      "casual"
+    ],
+    "img": "",
+    "thumb": ""
+  },
+  {
+    "id": "hair_hair_casual_blonde_133",
+    "kind": "hair",
+    "slot": "hair",
+    "style": "casual",
+    "color": "blonde",
+    "name": "Beach blonde waves",
+    "prompt_en": "tousled beach blonde waves, middle part",
+    "tags": [
+      "wardrobe-catalogue",
+      "hair",
+      "beach",
+      "blonde",
+      "waves",
+      "tousled"
+    ],
+    "img": "",
+    "thumb": ""
+  },
+  {
+    "id": "hair_hair_casual_brown_132",
+    "kind": "hair",
+    "slot": "hair",
+    "style": "casual",
+    "color": "brown",
+    "name": "Textured lob",
+    "prompt_en": "chin-length textured brown lob haircut",
+    "tags": [
+      "wardrobe-catalogue",
+      "hair",
+      "textured",
+      "lob",
+      "haircut",
+      "brown",
+      "chin-length"
+    ],
+    "img": "",
+    "thumb": ""
+  },
+  {
+    "id": "hair_hair_classic_auburn_130",
+    "kind": "hair",
+    "slot": "hair",
+    "style": "classic",
+    "color": "auburn",
+    "name": "Auburn side part",
+    "prompt_en": "auburn hair with deep side part, tucked behind ear",
+    "tags": [
+      "wardrobe-catalogue",
+      "hair",
+      "auburn",
+      "side part",
+      "classic",
+      "tucked"
+    ],
+    "img": "",
+    "thumb": ""
+  },
+  {
+    "id": "hair_hair_classic_black_127",
+    "kind": "hair",
+    "slot": "hair",
+    "style": "classic",
+    "color": "black",
+    "name": "Sleek black ponytail",
+    "prompt_en": "sleek high black ponytail with middle part",
+    "tags": [
+      "wardrobe-catalogue",
+      "hair",
+      "ponytail",
+      "sleek",
+      "black",
+      "middle part"
+    ],
+    "img": "/img/7980c7a263bc.webp",
+    "thumb": "/img/404eb40c0b40.webp"
+  },
+  {
+    "id": "hair_hair_classic_blonde_129",
+    "kind": "hair",
+    "slot": "hair",
+    "style": "classic",
+    "color": "blonde",
+    "name": "Honey blonde waves",
+    "prompt_en": "shoulder-length honey blonde soft waves",
+    "tags": [
+      "wardrobe-catalogue",
+      "hair",
+      "blonde",
+      "waves",
+      "shoulder-length",
+      "classic"
+    ],
+    "img": "",
+    "thumb": ""
+  },
+  {
+    "id": "hair_hair_classic_brown_128",
+    "kind": "hair",
+    "slot": "hair",
+    "style": "classic",
+    "color": "brown",
+    "name": "Chestnut low bun",
+    "prompt_en": "smooth chestnut brown low chignon bun",
+    "tags": [
+      "wardrobe-catalogue",
+      "hair",
+      "bun",
+      "chignon",
+      "low",
+      "smooth",
+      "chestnut"
+    ],
+    "img": "",
+    "thumb": ""
+  },
+  {
+    "id": "hair_hair_editorial_platinum_151",
+    "kind": "hair",
+    "slot": "hair",
+    "style": "editorial",
+    "color": "platinum",
+    "name": "Wet-look slick back",
+    "prompt_en": "platinum hair slicked back in wet-look editorial style",
+    "tags": [
+      "wardrobe-catalogue",
+      "hair",
+      "platinum",
+      "slicked",
+      "wet-look",
+      "editorial"
+    ],
+    "img": "",
+    "thumb": ""
+  },
+  {
+    "id": "hair_hair_elegant_black_145",
+    "kind": "hair",
+    "slot": "hair",
+    "style": "elegant",
+    "color": "black",
+    "name": "Sleek low pony",
+    "prompt_en": "sleek black low ponytail at the nape",
+    "tags": [
+      "wardrobe-catalogue",
+      "hair",
+      "sleek",
+      "ponytail",
+      "low",
+      "black",
+      "elegant"
+    ],
+    "img": "",
+    "thumb": ""
+  },
+  {
+    "id": "hair_hair_elegant_silver_146",
+    "kind": "hair",
+    "slot": "hair",
+    "style": "elegant",
+    "color": "silver",
+    "name": "Silver bob",
+    "prompt_en": "chin-length silver gray sleek bob",
+    "tags": [
+      "wardrobe-catalogue",
+      "hair",
+      "silver",
+      "bob",
+      "sleek",
+      "elegant"
+    ],
+    "img": "",
+    "thumb": ""
+  },
+  {
+    "id": "hair_hair_formal_black_134",
+    "kind": "hair",
+    "slot": "hair",
+    "style": "formal",
+    "color": "black",
+    "name": "Polished black updo",
+    "prompt_en": "polished black hair swept into a low twisted updo",
+    "tags": [
+      "wardrobe-catalogue",
+      "hair",
+      "updo",
+      "polished",
+      "black",
+      "formal"
+    ],
+    "img": "",
+    "thumb": ""
+  },
+  {
+    "id": "hair_hair_formal_dark_brown_135",
+    "kind": "hair",
+    "slot": "hair",
+    "style": "formal",
+    "color": "dark_brown",
+    "name": "Hollywood waves",
+    "prompt_en": "dark brown Hollywood glamour waves, side part",
+    "tags": [
+      "wardrobe-catalogue",
+      "hair",
+      "hollywood",
+      "glamour",
+      "waves",
+      "side part"
+    ],
+    "img": "",
+    "thumb": ""
+  },
+  {
+    "id": "hair_hair_formal_updo_136",
+    "kind": "hair",
+    "slot": "hair",
+    "style": "formal",
+    "color": "updo",
+    "name": "Elegant braided updo",
+    "prompt_en": "intricate braided updo with delicate face-framing tendrils",
+    "tags": [
+      "wardrobe-catalogue",
+      "hair",
+      "braided",
+      "updo",
+      "elegant",
+      "tendrils",
+      "formal"
+    ],
+    "img": "",
+    "thumb": ""
+  },
+  {
+    "id": "hair_hair_minimal_black_149",
+    "kind": "hair",
+    "slot": "hair",
+    "style": "minimal",
+    "color": "black",
+    "name": "Straight blunt bob",
+    "prompt_en": "sharp black blunt bob at the jawline",
+    "tags": [
+      "wardrobe-catalogue",
+      "hair",
+      "bob",
+      "straight",
+      "blunt",
+      "minimal"
+    ],
+    "img": "",
+    "thumb": ""
+  },
+  {
+    "id": "hair_hair_minimal_brown_150",
+    "kind": "hair",
+    "slot": "hair",
+    "style": "minimal",
+    "color": "brown",
+    "name": "Center-part straight",
+    "prompt_en": "long straight brown hair with center part",
+    "tags": [
+      "wardrobe-catalogue",
+      "hair",
+      "straight",
+      "brown",
+      "center-part",
+      "long"
+    ],
+    "img": "",
+    "thumb": ""
+  },
+  {
+    "id": "hair_hair_romantic_brunette_141",
+    "kind": "hair",
+    "slot": "hair",
+    "style": "romantic",
+    "color": "brunette",
+    "name": "Romantic curls",
+    "prompt_en": "long brunette loose romantic curls",
+    "tags": [
+      "wardrobe-catalogue",
+      "hair",
+      "curls",
+      "brunette",
+      "romantic",
+      "long"
+    ],
+    "img": "",
+    "thumb": ""
+  },
+  {
+    "id": "hair_hair_romantic_red_142",
+    "kind": "hair",
+    "slot": "hair",
+    "style": "romantic",
+    "color": "red",
+    "name": "Soft red waves",
+    "prompt_en": "long soft copper-red waves",
+    "tags": [
+      "wardrobe-catalogue",
+      "hair",
+      "soft",
+      "waves",
+      "red",
+      "copper"
+    ],
+    "img": "",
+    "thumb": ""
+  },
+  {
+    "id": "hair_hair_sporty_black_139",
+    "kind": "hair",
+    "slot": "hair",
+    "style": "sporty",
+    "color": "black",
+    "name": "High braided pony",
+    "prompt_en": "high black ponytail with tight braid detail",
+    "tags": [
+      "wardrobe-catalogue",
+      "hair",
+      "ponytail",
+      "braided",
+      "high",
+      "sporty"
+    ],
+    "img": "",
+    "thumb": ""
+  },
+  {
+    "id": "hair_hair_sporty_blonde_140",
+    "kind": "hair",
+    "slot": "hair",
+    "style": "sporty",
+    "color": "blonde",
+    "name": "Short pixie",
+    "prompt_en": "platinum blonde short pixie cut",
+    "tags": [
+      "wardrobe-catalogue",
+      "hair",
+      "pixie",
+      "blonde",
+      "short",
+      "sporty"
+    ],
+    "img": "",
+    "thumb": ""
+  },
+  {
+    "id": "hair_hair_streetwear_black_137",
+    "kind": "hair",
+    "slot": "hair",
+    "style": "streetwear",
+    "color": "black",
+    "name": "Box braids",
+    "prompt_en": "long black box braids past the shoulders",
+    "tags": [
+      "wardrobe-catalogue",
+      "hair",
+      "box braids",
+      "long hair",
+      "black",
+      "streetwear"
+    ],
+    "img": "",
+    "thumb": ""
+  },
+  {
+    "id": "hair_hair_streetwear_brown_138",
+    "kind": "hair",
+    "slot": "hair",
+    "style": "streetwear",
+    "color": "brown",
+    "name": "Curly shag",
+    "prompt_en": "medium-length curly brown shag with bangs",
+    "tags": [
+      "wardrobe-catalogue",
+      "hair",
+      "curly",
+      "shag",
+      "bangs",
+      "brown"
+    ],
+    "img": "",
+    "thumb": ""
+  },
+  {
+    "id": "hair_hair_vintage_black_147",
+    "kind": "hair",
+    "slot": "hair",
+    "style": "vintage",
+    "color": "black",
+    "name": "Vintage finger waves",
+    "prompt_en": "short black hair styled in vintage finger waves",
+    "tags": [
+      "wardrobe-catalogue",
+      "hair",
+      "finger waves",
+      "short hair",
+      "vintage",
+      "black"
+    ],
+    "img": "",
+    "thumb": ""
+  },
+  {
+    "id": "hair_hair_vintage_blonde_148",
+    "kind": "hair",
+    "slot": "hair",
+    "style": "vintage",
+    "color": "blonde",
+    "name": "Pin-up rolls",
+    "prompt_en": "blonde hair in 1940s victory roll style",
+    "tags": [
+      "wardrobe-catalogue",
+      "hair",
+      "blonde",
+      "victory roll",
+      "1940s",
+      "pin-up",
+      "vintage"
+    ],
+    "img": "",
+    "thumb": ""
+  }
+]

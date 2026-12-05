@@ -1,0 +1,397 @@
+[
+  {
+    "id": "garment_bottom_bohemian_brown_038",
+    "kind": "garment",
+    "slot": "bottom",
+    "style": "bohemian",
+    "color": "brown",
+    "name": "Brown wide culottes",
+    "prompt_en": "brown flowing wide-leg culotte pants",
+    "tags": [
+      "wardrobe-catalogue",
+      "bottom",
+      "culottes",
+      "wide-leg",
+      "brown",
+      "bohemian",
+      "pants"
+    ],
+    "img": "/img/5d51181e02a5.webp",
+    "thumb": "/img/5d1bd674e258.webp"
+  },
+  {
+    "id": "garment_bottom_bohemian_teal_039",
+    "kind": "garment",
+    "slot": "bottom",
+    "style": "bohemian",
+    "color": "teal",
+    "name": "Teal patterned skirt",
+    "prompt_en": "teal flowing midi skirt with subtle print",
+    "tags": [
+      "wardrobe-catalogue",
+      "bottom",
+      "skirt",
+      "midi",
+      "teal",
+      "patterned",
+      "bohemian"
+    ],
+    "img": "/img/c31f8c79ff63.webp",
+    "thumb": "/img/5a54b340a05d.webp"
+  },
+  {
+    "id": "garment_bottom_casual_black_028",
+    "kind": "garment",
+    "slot": "bottom",
+    "style": "casual",
+    "color": "black",
+    "name": "Black skinny jeans",
+    "prompt_en": "black stretch skinny jeans",
+    "tags": [
+      "wardrobe-catalogue",
+      "bottom",
+      "jeans",
+      "skinny",
+      "black",
+      "wardrobe"
+    ],
+    "img": "/img/7a44aad301fc.webp",
+    "thumb": "/img/83c6643cb040.webp"
+  },
+  {
+    "id": "garment_bottom_casual_blue_027",
+    "kind": "garment",
+    "slot": "bottom",
+    "style": "casual",
+    "color": "blue",
+    "name": "Medium wash jeans",
+    "prompt_en": "medium wash straight-leg blue denim jeans",
+    "tags": [
+      "wardrobe-catalogue",
+      "bottom",
+      "jeans",
+      "denim",
+      "medium wash",
+      "wardrobe"
+    ],
+    "img": "/img/883667ed61fe.webp",
+    "thumb": "/img/c09693630fed.webp"
+  },
+  {
+    "id": "garment_bottom_casual_white_029",
+    "kind": "garment",
+    "slot": "bottom",
+    "style": "casual",
+    "color": "white",
+    "name": "White wide-leg trousers",
+    "prompt_en": "white high-waist wide-leg linen trousers",
+    "tags": [
+      "wardrobe-catalogue",
+      "bottom",
+      "trousers",
+      "wide-leg",
+      "linen",
+      "high-waist"
+    ],
+    "img": "/img/01ce2ad9a6b0.webp",
+    "thumb": "/img/024765f1e77b.webp"
+  },
+  {
+    "id": "garment_bottom_elegant_black_040",
+    "kind": "garment",
+    "slot": "bottom",
+    "style": "elegant",
+    "color": "black",
+    "name": "Black pencil skirt",
+    "prompt_en": "black knee-length pencil skirt in structured crepe",
+    "tags": [
+      "wardrobe-catalogue",
+      "bottom",
+      "skirt",
+      "pencil",
+      "crepe",
+      "wardrobe"
+    ],
+    "img": "/img/89c0a1063248.webp",
+    "thumb": "/img/d5c0a0363eb8.webp"
+  },
+  {
+    "id": "garment_bottom_elegant_ivory_041",
+    "kind": "garment",
+    "slot": "bottom",
+    "style": "elegant",
+    "color": "ivory",
+    "name": "Ivory pleated midi skirt",
+    "prompt_en": "ivory pleated satin midi skirt",
+    "tags": [
+      "wardrobe-catalogue",
+      "bottom",
+      "skirt",
+      "pleated",
+      "midi",
+      "satin",
+      "ivory",
+      "wardrobe"
+    ],
+    "img": "/img/a83e5cc9a561.webp",
+    "thumb": "/img/a5d315d4d466.webp"
+  },
+  {
+    "id": "garment_bottom_formal_charcoal_030",
+    "kind": "garment",
+    "slot": "bottom",
+    "style": "formal",
+    "color": "charcoal",
+    "name": "Charcoal tailored trousers",
+    "prompt_en": "charcoal gray tailored wool trousers",
+    "tags": [
+      "wardrobe-catalogue",
+      "bottom",
+      "trousers",
+      "charcoal",
+      "tailored",
+      "wool",
+      "wardrobe"
+    ],
+    "img": "/img/27563407cb1c.webp",
+    "thumb": "/img/c60ab1e7abb8.webp"
+  },
+  {
+    "id": "garment_bottom_formal_navy_031",
+    "kind": "garment",
+    "slot": "bottom",
+    "style": "formal",
+    "color": "navy",
+    "name": "Navy pleated slacks",
+    "prompt_en": "navy pleated wool dress slacks",
+    "tags": [
+      "wardrobe-catalogue",
+      "bottom",
+      "slacks",
+      "pleated",
+      "navy",
+      "wool",
+      "wardrobe"
+    ],
+    "img": "/img/127efbb9b1e3.webp",
+    "thumb": "/img/cbd528c1d375.webp"
+  },
+  {
+    "id": "garment_bottom_minimal_white_044",
+    "kind": "garment",
+    "slot": "bottom",
+    "style": "minimal",
+    "color": "white",
+    "name": "White straight trousers",
+    "prompt_en": "white minimalist straight-leg trousers",
+    "tags": [
+      "wardrobe-catalogue",
+      "bottom",
+      "trousers",
+      "white",
+      "minimal",
+      "straight-leg"
+    ],
+    "img": "/img/2e197d52f1c7.webp",
+    "thumb": "/img/05a29cbca737.webp"
+  },
+  {
+    "id": "garment_bottom_preppy_khaki_034",
+    "kind": "garment",
+    "slot": "bottom",
+    "style": "preppy",
+    "color": "khaki",
+    "name": "Khaki chinos",
+    "prompt_en": "khaki slim-fit cotton chino pants",
+    "tags": [
+      "wardrobe-catalogue",
+      "bottom",
+      "khaki",
+      "chinos",
+      "pants",
+      "slim-fit",
+      "cotton",
+      "wardrobe"
+    ],
+    "img": "/img/205c22167adb.webp",
+    "thumb": "/img/2d29be7206b9.webp"
+  },
+  {
+    "id": "garment_bottom_preppy_navy_035",
+    "kind": "garment",
+    "slot": "bottom",
+    "style": "preppy",
+    "color": "navy",
+    "name": "Navy shorts",
+    "prompt_en": "navy tailored shorts above the knee",
+    "tags": [
+      "wardrobe-catalogue",
+      "bottom",
+      "shorts",
+      "navy",
+      "tailored",
+      "wardrobe"
+    ],
+    "img": "/img/b8eecb1feaa5.webp",
+    "thumb": "/img/466c1351a8f0.webp"
+  },
+  {
+    "id": "garment_bottom_romantic_blush_043",
+    "kind": "garment",
+    "slot": "bottom",
+    "style": "romantic",
+    "color": "blush",
+    "name": "Blush A-line skirt",
+    "prompt_en": "blush pink A-line midi skirt",
+    "tags": [
+      "wardrobe-catalogue",
+      "bottom",
+      "skirt",
+      "a-line",
+      "midi",
+      "blush",
+      "pink",
+      "wardrobe"
+    ],
+    "img": "/img/1d7f901560c8.webp",
+    "thumb": "/img/668b4ce89e6a.webp"
+  },
+  {
+    "id": "garment_bottom_sporty_black_037",
+    "kind": "garment",
+    "slot": "bottom",
+    "style": "sporty",
+    "color": "black",
+    "name": "Black leggings",
+    "prompt_en": "black high-waist compression leggings",
+    "tags": [
+      "wardrobe-catalogue",
+      "bottom",
+      "leggings",
+      "high-waist",
+      "compression",
+      "wardrobe"
+    ],
+    "img": "/img/57e387eba221.webp",
+    "thumb": "/img/45e6c780aefd.webp"
+  },
+  {
+    "id": "garment_bottom_sporty_gray_036",
+    "kind": "garment",
+    "slot": "bottom",
+    "style": "sporty",
+    "color": "gray",
+    "name": "Gray track pants",
+    "prompt_en": "heather gray side-stripe track pants",
+    "tags": [
+      "wardrobe-catalogue",
+      "bottom",
+      "track pants",
+      "heather",
+      "side-stripe",
+      "wardrobe"
+    ],
+    "img": "/img/c42ba37ef77c.webp",
+    "thumb": "/img/f2d83f473e1c.webp"
+  },
+  {
+    "id": "garment_bottom_streetwear_black_033",
+    "kind": "garment",
+    "slot": "bottom",
+    "style": "streetwear",
+    "color": "black",
+    "name": "Black joggers",
+    "prompt_en": "black tapered athletic joggers",
+    "tags": [
+      "wardrobe-catalogue",
+      "bottom",
+      "joggers",
+      "tapered",
+      "athletic",
+      "wardrobe"
+    ],
+    "img": "/img/1c9b3b5ac929.webp",
+    "thumb": "/img/6f249e2a8949.webp"
+  },
+  {
+    "id": "garment_bottom_streetwear_camo_032",
+    "kind": "garment",
+    "slot": "bottom",
+    "style": "streetwear",
+    "color": "camo",
+    "name": "Camo cargo pants",
+    "prompt_en": "green camo print cargo pants with side pockets",
+    "tags": [
+      "wardrobe-catalogue",
+      "bottom",
+      "cargo",
+      "pants",
+      "camo",
+      "green",
+      "streetwear"
+    ],
+    "img": "/img/381b16c241ff.webp",
+    "thumb": "/img/50e3ec01b7e7.webp"
+  },
+  {
+    "id": "garment_bottom_vintage_denim_045",
+    "kind": "garment",
+    "slot": "bottom",
+    "style": "vintage",
+    "color": "denim",
+    "name": "Denim midi skirt",
+    "prompt_en": "medium wash denim A-line midi skirt",
+    "tags": [
+      "wardrobe-catalogue",
+      "bottom",
+      "denim",
+      "midi",
+      "skirt",
+      "a-line",
+      "wardrobe"
+    ],
+    "img": "/img/988dab85f403.webp",
+    "thumb": "/img/811662a44680.webp"
+  },
+  {
+    "id": "garment_bottom_vintage_plaid_046",
+    "kind": "garment",
+    "slot": "bottom",
+    "style": "vintage",
+    "color": "plaid",
+    "name": "Plaid mini skirt",
+    "prompt_en": "red and black plaid pleated mini skirt",
+    "tags": [
+      "wardrobe-catalogue",
+      "bottom",
+      "skirt",
+      "mini",
+      "plaid",
+      "red",
+      "black",
+      "vintage"
+    ],
+    "img": "/img/cbbfb2c883c5.webp",
+    "thumb": "/img/7b50fb408ae1.webp"
+  },
+  {
+    "id": "garment_bottom_workwear_tan_042",
+    "kind": "garment",
+    "slot": "bottom",
+    "style": "workwear",
+    "color": "tan",
+    "name": "Tan work pants",
+    "prompt_en": "tan cotton carpenter work pants",
+    "tags": [
+      "wardrobe-catalogue",
+      "bottom",
+      "pants",
+      "workwear",
+      "tan",
+      "cotton",
+      "carpenter"
+    ],
+    "img": "/img/51def92b5a8e.webp",
+    "thumb": "/img/acd088fde562.webp"
+  }
+]

@@ -1,0 +1,2963 @@
+[
+  {
+    "id": "garment_accessory_bohemian_turquoise_113",
+    "kind": "garment",
+    "slot": "accessory",
+    "style": "bohemian",
+    "color": "turquoise",
+    "name": "Turquoise beaded necklace",
+    "prompt_en": "turquoise stone beaded long necklace",
+    "tags": [
+      "wardrobe-catalogue",
+      "accessory",
+      "necklace",
+      "beaded",
+      "turquoise",
+      "bohemian"
+    ],
+    "img": "",
+    "thumb": ""
+  },
+  {
+    "id": "garment_accessory_bohemian_wood_114",
+    "kind": "garment",
+    "slot": "accessory",
+    "style": "bohemian",
+    "color": "wood",
+    "name": "Wooden bangle stack",
+    "prompt_en": "stack of carved wooden bangles",
+    "tags": [
+      "wardrobe-catalogue",
+      "accessory",
+      "bangle",
+      "wooden",
+      "stack",
+      "bohemian"
+    ],
+    "img": "",
+    "thumb": ""
+  },
+  {
+    "id": "garment_accessory_casual_brown_107",
+    "kind": "garment",
+    "slot": "accessory",
+    "style": "casual",
+    "color": "brown",
+    "name": "Brown leather belt",
+    "prompt_en": "brown leather waist belt with brass buckle",
+    "tags": [
+      "wardrobe-catalogue",
+      "accessory",
+      "belt",
+      "leather",
+      "waist",
+      "brass"
+    ],
+    "img": "",
+    "thumb": ""
+  },
+  {
+    "id": "garment_accessory_elegant_gold_111",
+    "kind": "garment",
+    "slot": "accessory",
+    "style": "elegant",
+    "color": "gold",
+    "name": "Gold hoop earrings",
+    "prompt_en": "large gold hoop earrings",
+    "tags": [
+      "wardrobe-catalogue",
+      "accessory",
+      "earrings",
+      "gold",
+      "hoop",
+      "elegant"
+    ],
+    "img": "",
+    "thumb": ""
+  },
+  {
+    "id": "garment_accessory_elegant_pearl_112",
+    "kind": "garment",
+    "slot": "accessory",
+    "style": "elegant",
+    "color": "pearl",
+    "name": "Pearl strand necklace",
+    "prompt_en": "classic white pearl strand necklace",
+    "tags": [
+      "wardrobe-catalogue",
+      "accessory",
+      "necklace",
+      "pearl",
+      "strand",
+      "classic"
+    ],
+    "img": "",
+    "thumb": ""
+  },
+  {
+    "id": "garment_accessory_formal_black_108",
+    "kind": "garment",
+    "slot": "accessory",
+    "style": "formal",
+    "color": "black",
+    "name": "Black silk scarf",
+    "prompt_en": "black silk neck scarf",
+    "tags": [
+      "wardrobe-catalogue",
+      "accessory",
+      "scarf",
+      "silk",
+      "neck",
+      "black"
+    ],
+    "img": "",
+    "thumb": ""
+  },
+  {
+    "id": "garment_accessory_minimal_silver_118",
+    "kind": "garment",
+    "slot": "accessory",
+    "style": "minimal",
+    "color": "silver",
+    "name": "Thin silver ring set",
+    "prompt_en": "thin sterling silver stacking rings",
+    "tags": [
+      "wardrobe-catalogue",
+      "accessory",
+      "ring",
+      "stacking",
+      "silver",
+      "minimal"
+    ],
+    "img": "",
+    "thumb": ""
+  },
+  {
+    "id": "garment_accessory_party_crystal_122",
+    "kind": "garment",
+    "slot": "accessory",
+    "style": "party",
+    "color": "crystal",
+    "name": "Crystal clutch",
+    "prompt_en": "silver crystal evening clutch purse",
+    "tags": [
+      "wardrobe-catalogue",
+      "accessory",
+      "clutch",
+      "purse",
+      "evening",
+      "silver",
+      "crystal"
+    ],
+    "img": "",
+    "thumb": ""
+  },
+  {
+    "id": "garment_accessory_preppy_navy_110",
+    "kind": "garment",
+    "slot": "accessory",
+    "style": "preppy",
+    "color": "navy",
+    "name": "Navy striped tie",
+    "prompt_en": "navy and red striped silk necktie",
+    "tags": [
+      "wardrobe-catalogue",
+      "accessory",
+      "tie",
+      "striped",
+      "silk",
+      "navy",
+      "red"
+    ],
+    "img": "",
+    "thumb": ""
+  },
+  {
+    "id": "garment_accessory_romantic_rose_117",
+    "kind": "garment",
+    "slot": "accessory",
+    "style": "romantic",
+    "color": "rose",
+    "name": "Rose hair clip",
+    "prompt_en": "rose gold floral hair clip",
+    "tags": [
+      "wardrobe-catalogue",
+      "accessory",
+      "hair clip",
+      "rose",
+      "floral",
+      "wardrobe"
+    ],
+    "img": "",
+    "thumb": ""
+  },
+  {
+    "id": "garment_accessory_sporty_black_115",
+    "kind": "garment",
+    "slot": "accessory",
+    "style": "sporty",
+    "color": "black",
+    "name": "Black baseball cap",
+    "prompt_en": "black cotton baseball cap",
+    "tags": [
+      "wardrobe-catalogue",
+      "accessory",
+      "cap",
+      "baseball",
+      "black",
+      "cotton"
+    ],
+    "img": "",
+    "thumb": ""
+  },
+  {
+    "id": "garment_accessory_sporty_white_116",
+    "kind": "garment",
+    "slot": "accessory",
+    "style": "sporty",
+    "color": "white",
+    "name": "White visor",
+    "prompt_en": "white athletic sun visor",
+    "tags": [
+      "wardrobe-catalogue",
+      "accessory",
+      "visor",
+      "athletic",
+      "sun"
+    ],
+    "img": "",
+    "thumb": ""
+  },
+  {
+    "id": "garment_accessory_streetwear_silver_109",
+    "kind": "garment",
+    "slot": "accessory",
+    "style": "streetwear",
+    "color": "silver",
+    "name": "Chunky chain necklace",
+    "prompt_en": "silver chunky chain necklace",
+    "tags": [
+      "wardrobe-catalogue",
+      "accessory",
+      "necklace",
+      "chunky",
+      "chain",
+      "silver"
+    ],
+    "img": "",
+    "thumb": ""
+  },
+  {
+    "id": "garment_accessory_summer_straw_125",
+    "kind": "garment",
+    "slot": "accessory",
+    "style": "summer",
+    "color": "straw",
+    "name": "Straw sun hat",
+    "prompt_en": "wide-brim natural straw sun hat",
+    "tags": [
+      "wardrobe-catalogue",
+      "accessory",
+      "hat",
+      "sun",
+      "straw",
+      "summer"
+    ],
+    "img": "",
+    "thumb": ""
+  },
+  {
+    "id": "garment_accessory_summer_tortoise_126",
+    "kind": "garment",
+    "slot": "accessory",
+    "style": "summer",
+    "color": "tortoise",
+    "name": "Tortoise sunglasses",
+    "prompt_en": "tortoise shell cat-eye sunglasses",
+    "tags": [
+      "wardrobe-catalogue",
+      "accessory",
+      "sunglasses",
+      "cat-eye",
+      "tortoise",
+      "summer"
+    ],
+    "img": "",
+    "thumb": ""
+  },
+  {
+    "id": "garment_accessory_vintage_cameo_119",
+    "kind": "garment",
+    "slot": "accessory",
+    "style": "vintage",
+    "color": "cameo",
+    "name": "Cameo brooch",
+    "prompt_en": "ivory cameo brooch on gold pin",
+    "tags": [
+      "wardrobe-catalogue",
+      "accessory",
+      "brooch",
+      "cameo",
+      "pin",
+      "vintage"
+    ],
+    "img": "",
+    "thumb": ""
+  },
+  {
+    "id": "garment_accessory_winter_black_124",
+    "kind": "garment",
+    "slot": "accessory",
+    "style": "winter",
+    "color": "black",
+    "name": "Black leather gloves",
+    "prompt_en": "black leather touchscreen gloves",
+    "tags": [
+      "wardrobe-catalogue",
+      "accessory",
+      "gloves",
+      "leather",
+      "touchscreen",
+      "winter"
+    ],
+    "img": "",
+    "thumb": ""
+  },
+  {
+    "id": "garment_accessory_winter_gray_123",
+    "kind": "garment",
+    "slot": "accessory",
+    "style": "winter",
+    "color": "gray",
+    "name": "Gray wool scarf",
+    "prompt_en": "soft gray wool wrap scarf",
+    "tags": [
+      "wardrobe-catalogue",
+      "accessory",
+      "scarf",
+      "wool",
+      "gray",
+      "winter"
+    ],
+    "img": "",
+    "thumb": ""
+  },
+  {
+    "id": "garment_accessory_work_black_120",
+    "kind": "garment",
+    "slot": "accessory",
+    "style": "work",
+    "color": "black",
+    "name": "Black structured tote",
+    "prompt_en": "black structured leather tote handbag",
+    "tags": [
+      "wardrobe-catalogue",
+      "accessory",
+      "tote",
+      "handbag",
+      "leather",
+      "structured"
+    ],
+    "img": "",
+    "thumb": ""
+  },
+  {
+    "id": "garment_accessory_work_tan_121",
+    "kind": "garment",
+    "slot": "accessory",
+    "style": "work",
+    "color": "tan",
+    "name": "Tan crossbody bag",
+    "prompt_en": "tan leather crossbody satchel bag",
+    "tags": [
+      "wardrobe-catalogue",
+      "accessory",
+      "crossbody",
+      "bag",
+      "satchel",
+      "leather"
+    ],
+    "img": "",
+    "thumb": ""
+  },
+  {
+    "id": "garment_bottom_bohemian_brown_038",
+    "kind": "garment",
+    "slot": "bottom",
+    "style": "bohemian",
+    "color": "brown",
+    "name": "Brown wide culottes",
+    "prompt_en": "brown flowing wide-leg culotte pants",
+    "tags": [
+      "wardrobe-catalogue",
+      "bottom",
+      "culottes",
+      "wide-leg",
+      "brown",
+      "bohemian",
+      "pants"
+    ],
+    "img": "/img/5d51181e02a5.webp",
+    "thumb": "/img/5d1bd674e258.webp"
+  },
+  {
+    "id": "garment_bottom_bohemian_teal_039",
+    "kind": "garment",
+    "slot": "bottom",
+    "style": "bohemian",
+    "color": "teal",
+    "name": "Teal patterned skirt",
+    "prompt_en": "teal flowing midi skirt with subtle print",
+    "tags": [
+      "wardrobe-catalogue",
+      "bottom",
+      "skirt",
+      "midi",
+      "teal",
+      "patterned",
+      "bohemian"
+    ],
+    "img": "/img/c31f8c79ff63.webp",
+    "thumb": "/img/5a54b340a05d.webp"
+  },
+  {
+    "id": "garment_bottom_casual_black_028",
+    "kind": "garment",
+    "slot": "bottom",
+    "style": "casual",
+    "color": "black",
+    "name": "Black skinny jeans",
+    "prompt_en": "black stretch skinny jeans",
+    "tags": [
+      "wardrobe-catalogue",
+      "bottom",
+      "jeans",
+      "skinny",
+      "black",
+      "wardrobe"
+    ],
+    "img": "/img/7a44aad301fc.webp",
+    "thumb": "/img/83c6643cb040.webp"
+  },
+  {
+    "id": "garment_bottom_casual_blue_027",
+    "kind": "garment",
+    "slot": "bottom",
+    "style": "casual",
+    "color": "blue",
+    "name": "Medium wash jeans",
+    "prompt_en": "medium wash straight-leg blue denim jeans",
+    "tags": [
+      "wardrobe-catalogue",
+      "bottom",
+      "jeans",
+      "denim",
+      "medium wash",
+      "wardrobe"
+    ],
+    "img": "/img/883667ed61fe.webp",
+    "thumb": "/img/c09693630fed.webp"
+  },
+  {
+    "id": "garment_bottom_casual_white_029",
+    "kind": "garment",
+    "slot": "bottom",
+    "style": "casual",
+    "color": "white",
+    "name": "White wide-leg trousers",
+    "prompt_en": "white high-waist wide-leg linen trousers",
+    "tags": [
+      "wardrobe-catalogue",
+      "bottom",
+      "trousers",
+      "wide-leg",
+      "linen",
+      "high-waist"
+    ],
+    "img": "/img/01ce2ad9a6b0.webp",
+    "thumb": "/img/024765f1e77b.webp"
+  },
+  {
+    "id": "garment_bottom_elegant_black_040",
+    "kind": "garment",
+    "slot": "bottom",
+    "style": "elegant",
+    "color": "black",
+    "name": "Black pencil skirt",
+    "prompt_en": "black knee-length pencil skirt in structured crepe",
+    "tags": [
+      "wardrobe-catalogue",
+      "bottom",
+      "skirt",
+      "pencil",
+      "crepe",
+      "wardrobe"
+    ],
+    "img": "/img/89c0a1063248.webp",
+    "thumb": "/img/d5c0a0363eb8.webp"
+  },
+  {
+    "id": "garment_bottom_elegant_ivory_041",
+    "kind": "garment",
+    "slot": "bottom",
+    "style": "elegant",
+    "color": "ivory",
+    "name": "Ivory pleated midi skirt",
+    "prompt_en": "ivory pleated satin midi skirt",
+    "tags": [
+      "wardrobe-catalogue",
+      "bottom",
+      "skirt",
+      "pleated",
+      "midi",
+      "satin",
+      "ivory",
+      "wardrobe"
+    ],
+    "img": "/img/a83e5cc9a561.webp",
+    "thumb": "/img/a5d315d4d466.webp"
+  },
+  {
+    "id": "garment_bottom_formal_charcoal_030",
+    "kind": "garment",
+    "slot": "bottom",
+    "style": "formal",
+    "color": "charcoal",
+    "name": "Charcoal tailored trousers",
+    "prompt_en": "charcoal gray tailored wool trousers",
+    "tags": [
+      "wardrobe-catalogue",
+      "bottom",
+      "trousers",
+      "charcoal",
+      "tailored",
+      "wool",
+      "wardrobe"
+    ],
+    "img": "/img/27563407cb1c.webp",
+    "thumb": "/img/c60ab1e7abb8.webp"
+  },
+  {
+    "id": "garment_bottom_formal_navy_031",
+    "kind": "garment",
+    "slot": "bottom",
+    "style": "formal",
+    "color": "navy",
+    "name": "Navy pleated slacks",
+    "prompt_en": "navy pleated wool dress slacks",
+    "tags": [
+      "wardrobe-catalogue",
+      "bottom",
+      "slacks",
+      "pleated",
+      "navy",
+      "wool",
+      "wardrobe"
+    ],
+    "img": "/img/127efbb9b1e3.webp",
+    "thumb": "/img/cbd528c1d375.webp"
+  },
+  {
+    "id": "garment_bottom_minimal_white_044",
+    "kind": "garment",
+    "slot": "bottom",
+    "style": "minimal",
+    "color": "white",
+    "name": "White straight trousers",
+    "prompt_en": "white minimalist straight-leg trousers",
+    "tags": [
+      "wardrobe-catalogue",
+      "bottom",
+      "trousers",
+      "white",
+      "minimal",
+      "straight-leg"
+    ],
+    "img": "/img/2e197d52f1c7.webp",
+    "thumb": "/img/05a29cbca737.webp"
+  },
+  {
+    "id": "garment_bottom_preppy_khaki_034",
+    "kind": "garment",
+    "slot": "bottom",
+    "style": "preppy",
+    "color": "khaki",
+    "name": "Khaki chinos",
+    "prompt_en": "khaki slim-fit cotton chino pants",
+    "tags": [
+      "wardrobe-catalogue",
+      "bottom",
+      "khaki",
+      "chinos",
+      "pants",
+      "slim-fit",
+      "cotton",
+      "wardrobe"
+    ],
+    "img": "/img/205c22167adb.webp",
+    "thumb": "/img/2d29be7206b9.webp"
+  },
+  {
+    "id": "garment_bottom_preppy_navy_035",
+    "kind": "garment",
+    "slot": "bottom",
+    "style": "preppy",
+    "color": "navy",
+    "name": "Navy shorts",
+    "prompt_en": "navy tailored shorts above the knee",
+    "tags": [
+      "wardrobe-catalogue",
+      "bottom",
+      "shorts",
+      "navy",
+      "tailored",
+      "wardrobe"
+    ],
+    "img": "/img/b8eecb1feaa5.webp",
+    "thumb": "/img/466c1351a8f0.webp"
+  },
+  {
+    "id": "garment_bottom_romantic_blush_043",
+    "kind": "garment",
+    "slot": "bottom",
+    "style": "romantic",
+    "color": "blush",
+    "name": "Blush A-line skirt",
+    "prompt_en": "blush pink A-line midi skirt",
+    "tags": [
+      "wardrobe-catalogue",
+      "bottom",
+      "skirt",
+      "a-line",
+      "midi",
+      "blush",
+      "pink",
+      "wardrobe"
+    ],
+    "img": "/img/1d7f901560c8.webp",
+    "thumb": "/img/668b4ce89e6a.webp"
+  },
+  {
+    "id": "garment_bottom_sporty_black_037",
+    "kind": "garment",
+    "slot": "bottom",
+    "style": "sporty",
+    "color": "black",
+    "name": "Black leggings",
+    "prompt_en": "black high-waist compression leggings",
+    "tags": [
+      "wardrobe-catalogue",
+      "bottom",
+      "leggings",
+      "high-waist",
+      "compression",
+      "wardrobe"
+    ],
+    "img": "/img/57e387eba221.webp",
+    "thumb": "/img/45e6c780aefd.webp"
+  },
+  {
+    "id": "garment_bottom_sporty_gray_036",
+    "kind": "garment",
+    "slot": "bottom",
+    "style": "sporty",
+    "color": "gray",
+    "name": "Gray track pants",
+    "prompt_en": "heather gray side-stripe track pants",
+    "tags": [
+      "wardrobe-catalogue",
+      "bottom",
+      "track pants",
+      "heather",
+      "side-stripe",
+      "wardrobe"
+    ],
+    "img": "/img/c42ba37ef77c.webp",
+    "thumb": "/img/f2d83f473e1c.webp"
+  },
+  {
+    "id": "garment_bottom_streetwear_black_033",
+    "kind": "garment",
+    "slot": "bottom",
+    "style": "streetwear",
+    "color": "black",
+    "name": "Black joggers",
+    "prompt_en": "black tapered athletic joggers",
+    "tags": [
+      "wardrobe-catalogue",
+      "bottom",
+      "joggers",
+      "tapered",
+      "athletic",
+      "wardrobe"
+    ],
+    "img": "/img/1c9b3b5ac929.webp",
+    "thumb": "/img/6f249e2a8949.webp"
+  },
+  {
+    "id": "garment_bottom_streetwear_camo_032",
+    "kind": "garment",
+    "slot": "bottom",
+    "style": "streetwear",
+    "color": "camo",
+    "name": "Camo cargo pants",
+    "prompt_en": "green camo print cargo pants with side pockets",
+    "tags": [
+      "wardrobe-catalogue",
+      "bottom",
+      "cargo",
+      "pants",
+      "camo",
+      "green",
+      "streetwear"
+    ],
+    "img": "/img/381b16c241ff.webp",
+    "thumb": "/img/50e3ec01b7e7.webp"
+  },
+  {
+    "id": "garment_bottom_vintage_denim_045",
+    "kind": "garment",
+    "slot": "bottom",
+    "style": "vintage",
+    "color": "denim",
+    "name": "Denim midi skirt",
+    "prompt_en": "medium wash denim A-line midi skirt",
+    "tags": [
+      "wardrobe-catalogue",
+      "bottom",
+      "denim",
+      "midi",
+      "skirt",
+      "a-line",
+      "wardrobe"
+    ],
+    "img": "/img/988dab85f403.webp",
+    "thumb": "/img/811662a44680.webp"
+  },
+  {
+    "id": "garment_bottom_vintage_plaid_046",
+    "kind": "garment",
+    "slot": "bottom",
+    "style": "vintage",
+    "color": "plaid",
+    "name": "Plaid mini skirt",
+    "prompt_en": "red and black plaid pleated mini skirt",
+    "tags": [
+      "wardrobe-catalogue",
+      "bottom",
+      "skirt",
+      "mini",
+      "plaid",
+      "red",
+      "black",
+      "vintage"
+    ],
+    "img": "/img/cbbfb2c883c5.webp",
+    "thumb": "/img/7b50fb408ae1.webp"
+  },
+  {
+    "id": "garment_bottom_workwear_tan_042",
+    "kind": "garment",
+    "slot": "bottom",
+    "style": "workwear",
+    "color": "tan",
+    "name": "Tan work pants",
+    "prompt_en": "tan cotton carpenter work pants",
+    "tags": [
+      "wardrobe-catalogue",
+      "bottom",
+      "pants",
+      "workwear",
+      "tan",
+      "cotton",
+      "carpenter"
+    ],
+    "img": "/img/51def92b5a8e.webp",
+    "thumb": "/img/acd088fde562.webp"
+  },
+  {
+    "id": "garment_dress_bohemian_rust_057",
+    "kind": "garment",
+    "slot": "dress",
+    "style": "bohemian",
+    "color": "rust",
+    "name": "Rust wrap maxi",
+    "prompt_en": "rust-colored wrap maxi dress with flutter hem",
+    "tags": [
+      "wardrobe-catalogue",
+      "dress",
+      "maxi",
+      "wrap",
+      "flutter hem",
+      "bohemian"
+    ],
+    "img": "",
+    "thumb": ""
+  },
+  {
+    "id": "garment_dress_bohemian_white_056",
+    "kind": "garment",
+    "slot": "dress",
+    "style": "bohemian",
+    "color": "white",
+    "name": "White maxi dress",
+    "prompt_en": "white tiered cotton maxi dress with embroidery",
+    "tags": [
+      "wardrobe-catalogue",
+      "dress",
+      "maxi dress",
+      "tiered",
+      "cotton",
+      "embroidery",
+      "bohemian",
+      "wardrobe"
+    ],
+    "img": "",
+    "thumb": ""
+  },
+  {
+    "id": "garment_dress_casual_denim_048",
+    "kind": "garment",
+    "slot": "dress",
+    "style": "casual",
+    "color": "denim",
+    "name": "Denim shirt dress",
+    "prompt_en": "medium wash denim shirt dress with belt",
+    "tags": [
+      "wardrobe-catalogue",
+      "dress",
+      "denim",
+      "shirt dress",
+      "belt",
+      "casual",
+      "wardrobe"
+    ],
+    "img": "",
+    "thumb": ""
+  },
+  {
+    "id": "garment_dress_casual_floral_047",
+    "kind": "garment",
+    "slot": "dress",
+    "style": "casual",
+    "color": "floral",
+    "name": "Floral sundress",
+    "prompt_en": "light floral print cotton sundress with thin straps",
+    "tags": [
+      "wardrobe-catalogue",
+      "dress",
+      "sundress",
+      "floral",
+      "cotton",
+      "straps",
+      "casual"
+    ],
+    "img": "/img/e5aff7f8840a.webp",
+    "thumb": "/img/95c42c0235cd.webp"
+  },
+  {
+    "id": "garment_dress_elegant_emerald_052",
+    "kind": "garment",
+    "slot": "dress",
+    "style": "elegant",
+    "color": "emerald",
+    "name": "Emerald gown",
+    "prompt_en": "floor-length emerald green satin evening gown",
+    "tags": [
+      "wardrobe-catalogue",
+      "dress",
+      "gown",
+      "emerald",
+      "satin",
+      "evening",
+      "elegant"
+    ],
+    "img": "",
+    "thumb": ""
+  },
+  {
+    "id": "garment_dress_elegant_gold_053",
+    "kind": "garment",
+    "slot": "dress",
+    "style": "elegant",
+    "color": "gold",
+    "name": "Gold slip dress",
+    "prompt_en": "champagne gold bias-cut slip midi dress",
+    "tags": [
+      "wardrobe-catalogue",
+      "dress",
+      "slip dress",
+      "midi",
+      "gold",
+      "elegant",
+      "bias-cut"
+    ],
+    "img": "",
+    "thumb": ""
+  },
+  {
+    "id": "garment_dress_formal_black_049",
+    "kind": "garment",
+    "slot": "dress",
+    "style": "formal",
+    "color": "black",
+    "name": "Little black dress",
+    "prompt_en": "classic knee-length little black sheath dress",
+    "tags": [
+      "wardrobe-catalogue",
+      "dress",
+      "black",
+      "sheath",
+      "knee-length",
+      "classic"
+    ],
+    "img": "",
+    "thumb": ""
+  },
+  {
+    "id": "garment_dress_formal_navy_051",
+    "kind": "garment",
+    "slot": "dress",
+    "style": "formal",
+    "color": "navy",
+    "name": "Navy wrap dress",
+    "prompt_en": "navy silk wrap dress with flutter sleeves",
+    "tags": [
+      "wardrobe-catalogue",
+      "dress",
+      "navy",
+      "silk",
+      "wrap",
+      "flutter"
+    ],
+    "img": "",
+    "thumb": ""
+  },
+  {
+    "id": "garment_dress_formal_red_050",
+    "kind": "garment",
+    "slot": "dress",
+    "style": "formal",
+    "color": "red",
+    "name": "Red cocktail dress",
+    "prompt_en": "structured red satin cocktail dress",
+    "tags": [
+      "wardrobe-catalogue",
+      "dress",
+      "cocktail",
+      "satin",
+      "red",
+      "formal",
+      "wardrobe"
+    ],
+    "img": "",
+    "thumb": ""
+  },
+  {
+    "id": "garment_dress_minimal_beige_062",
+    "kind": "garment",
+    "slot": "dress",
+    "style": "minimal",
+    "color": "beige",
+    "name": "Beige column dress",
+    "prompt_en": "beige minimalist column midi dress",
+    "tags": [
+      "wardrobe-catalogue",
+      "dress",
+      "beige",
+      "minimalist",
+      "column",
+      "midi",
+      "wardrobe"
+    ],
+    "img": "",
+    "thumb": ""
+  },
+  {
+    "id": "garment_dress_minimal_black_063",
+    "kind": "garment",
+    "slot": "dress",
+    "style": "minimal",
+    "color": "black",
+    "name": "Black slip midi",
+    "prompt_en": "black silk slip midi dress",
+    "tags": [
+      "wardrobe-catalogue",
+      "dress",
+      "slip",
+      "midi",
+      "silk",
+      "black",
+      "minimal"
+    ],
+    "img": "",
+    "thumb": ""
+  },
+  {
+    "id": "garment_dress_party_silver_066",
+    "kind": "garment",
+    "slot": "dress",
+    "style": "party",
+    "color": "silver",
+    "name": "Silver sequin mini",
+    "prompt_en": "silver sequin sleeveless mini party dress",
+    "tags": [
+      "wardrobe-catalogue",
+      "dress",
+      "sequin",
+      "mini",
+      "sleeveless",
+      "party",
+      "silver"
+    ],
+    "img": "",
+    "thumb": ""
+  },
+  {
+    "id": "garment_dress_preppy_coral_064",
+    "kind": "garment",
+    "slot": "dress",
+    "style": "preppy",
+    "color": "coral",
+    "name": "Coral fit-and-flare",
+    "prompt_en": "coral cotton fit-and-flare dress with cap sleeves",
+    "tags": [
+      "wardrobe-catalogue",
+      "dress",
+      "coral",
+      "cotton",
+      "cap sleeves",
+      "fit-and-flare"
+    ],
+    "img": "",
+    "thumb": ""
+  },
+  {
+    "id": "garment_dress_romantic_blush_054",
+    "kind": "garment",
+    "slot": "dress",
+    "style": "romantic",
+    "color": "blush",
+    "name": "Blush tulle dress",
+    "prompt_en": "blush pink tulle midi dress with fitted bodice",
+    "tags": [
+      "wardrobe-catalogue",
+      "dress",
+      "tulle",
+      "midi",
+      "blush",
+      "romantic"
+    ],
+    "img": "",
+    "thumb": ""
+  },
+  {
+    "id": "garment_dress_romantic_lavender_055",
+    "kind": "garment",
+    "slot": "dress",
+    "style": "romantic",
+    "color": "lavender",
+    "name": "Lavender lace dress",
+    "prompt_en": "lavender floral lace fit-and-flare dress",
+    "tags": [
+      "wardrobe-catalogue",
+      "dress",
+      "lace",
+      "floral",
+      "fit-and-flare",
+      "wardrobe"
+    ],
+    "img": "",
+    "thumb": ""
+  },
+  {
+    "id": "garment_dress_sporty_navy_059",
+    "kind": "garment",
+    "slot": "dress",
+    "style": "sporty",
+    "color": "navy",
+    "name": "Navy tennis dress",
+    "prompt_en": "navy athletic tennis dress with white trim",
+    "tags": [
+      "wardrobe-catalogue",
+      "dress",
+      "tennis",
+      "athletic",
+      "navy",
+      "white",
+      "sporty"
+    ],
+    "img": "",
+    "thumb": ""
+  },
+  {
+    "id": "garment_dress_streetwear_black_058",
+    "kind": "garment",
+    "slot": "dress",
+    "style": "streetwear",
+    "color": "black",
+    "name": "Black T-shirt dress",
+    "prompt_en": "oversized black cotton T-shirt dress",
+    "tags": [
+      "wardrobe-catalogue",
+      "dress",
+      "t-shirt",
+      "oversized",
+      "cotton",
+      "black",
+      "wardrobe"
+    ],
+    "img": "",
+    "thumb": ""
+  },
+  {
+    "id": "garment_dress_vintage_mint_061",
+    "kind": "garment",
+    "slot": "dress",
+    "style": "vintage",
+    "color": "mint",
+    "name": "Mint shirtwaist dress",
+    "prompt_en": "mint green cotton shirtwaist dress with full skirt",
+    "tags": [
+      "wardrobe-catalogue",
+      "dress",
+      "mint",
+      "shirtwaist",
+      "cotton",
+      "full skirt"
+    ],
+    "img": "",
+    "thumb": ""
+  },
+  {
+    "id": "garment_dress_vintage_polka_060",
+    "kind": "garment",
+    "slot": "dress",
+    "style": "vintage",
+    "color": "polka",
+    "name": "Polka dot dress",
+    "prompt_en": "navy dress with white polka dots and sweetheart neckline",
+    "tags": [
+      "wardrobe-catalogue",
+      "dress",
+      "polka dot",
+      "sweetheart",
+      "navy",
+      "vintage"
+    ],
+    "img": "",
+    "thumb": ""
+  },
+  {
+    "id": "garment_dress_work_gray_065",
+    "kind": "garment",
+    "slot": "dress",
+    "style": "work",
+    "color": "gray",
+    "name": "Gray sheath dress",
+    "prompt_en": "gray tailored sheath dress for office",
+    "tags": [
+      "wardrobe-catalogue",
+      "dress",
+      "sheath",
+      "office",
+      "tailored",
+      "work"
+    ],
+    "img": "",
+    "thumb": ""
+  },
+  {
+    "id": "garment_outer_bohemian_brown_079",
+    "kind": "garment",
+    "slot": "outer",
+    "style": "bohemian",
+    "color": "brown",
+    "name": "Brown fringed vest",
+    "prompt_en": "brown suede fringed vest",
+    "tags": [
+      "wardrobe-catalogue",
+      "outer",
+      "vest",
+      "fringed",
+      "suede",
+      "brown",
+      "bohemian"
+    ],
+    "img": "",
+    "thumb": ""
+  },
+  {
+    "id": "garment_outer_bohemian_pattern_080",
+    "kind": "garment",
+    "slot": "outer",
+    "style": "bohemian",
+    "color": "pattern",
+    "name": "Patchwork cardigan",
+    "prompt_en": "colorful patchwork knit long cardigan",
+    "tags": [
+      "wardrobe-catalogue",
+      "outer",
+      "cardigan",
+      "patchwork",
+      "knit",
+      "bohemian",
+      "outerwear"
+    ],
+    "img": "",
+    "thumb": ""
+  },
+  {
+    "id": "garment_outer_casual_black_068",
+    "kind": "garment",
+    "slot": "outer",
+    "style": "casual",
+    "color": "black",
+    "name": "Black moto jacket",
+    "prompt_en": "black faux-leather moto jacket with silver zips",
+    "tags": [
+      "wardrobe-catalogue",
+      "outer",
+      "jacket",
+      "moto",
+      "faux-leather",
+      "outerwear",
+      "black",
+      "silver"
+    ],
+    "img": "",
+    "thumb": ""
+  },
+  {
+    "id": "garment_outer_casual_denim_067",
+    "kind": "garment",
+    "slot": "outer",
+    "style": "casual",
+    "color": "denim",
+    "name": "Classic denim jacket",
+    "prompt_en": "medium wash denim trucker jacket",
+    "tags": [
+      "wardrobe-catalogue",
+      "outer",
+      "denim",
+      "jacket",
+      "trucker",
+      "wardrobe"
+    ],
+    "img": "",
+    "thumb": ""
+  },
+  {
+    "id": "garment_outer_elegant_black_077",
+    "kind": "garment",
+    "slot": "outer",
+    "style": "elegant",
+    "color": "black",
+    "name": "Black cape coat",
+    "prompt_en": "black wool cape-style coat",
+    "tags": [
+      "wardrobe-catalogue",
+      "outer",
+      "cape",
+      "coat",
+      "wool",
+      "black",
+      "wardrobe"
+    ],
+    "img": "",
+    "thumb": ""
+  },
+  {
+    "id": "garment_outer_elegant_cream_078",
+    "kind": "garment",
+    "slot": "outer",
+    "style": "elegant",
+    "color": "cream",
+    "name": "Cream faux fur",
+    "prompt_en": "cream faux-fur collar wrap coat",
+    "tags": [
+      "wardrobe-catalogue",
+      "outer",
+      "garment",
+      "faux fur",
+      "coat",
+      "wrap",
+      "outerwear"
+    ],
+    "img": "",
+    "thumb": ""
+  },
+  {
+    "id": "garment_outer_formal_gray_070",
+    "kind": "garment",
+    "slot": "outer",
+    "style": "formal",
+    "color": "gray",
+    "name": "Gray wool coat",
+    "prompt_en": "charcoal gray knee-length wool overcoat",
+    "tags": [
+      "wardrobe-catalogue",
+      "outer",
+      "coat",
+      "wool",
+      "overcoat",
+      "gray",
+      "wardrobe"
+    ],
+    "img": "",
+    "thumb": ""
+  },
+  {
+    "id": "garment_outer_formal_navy_069",
+    "kind": "garment",
+    "slot": "outer",
+    "style": "formal",
+    "color": "navy",
+    "name": "Navy blazer",
+    "prompt_en": "navy tailored single-breasted blazer",
+    "tags": [
+      "wardrobe-catalogue",
+      "outer",
+      "blazer",
+      "navy",
+      "tailored",
+      "outerwear",
+      "wardrobe"
+    ],
+    "img": "",
+    "thumb": ""
+  },
+  {
+    "id": "garment_outer_minimal_black_083",
+    "kind": "garment",
+    "slot": "outer",
+    "style": "minimal",
+    "color": "black",
+    "name": "Black long coat",
+    "prompt_en": "black minimalist long wool coat",
+    "tags": [
+      "wardrobe-catalogue",
+      "outer",
+      "wardrobe",
+      "catalogue",
+      "coat",
+      "minimal"
+    ],
+    "img": "",
+    "thumb": ""
+  },
+  {
+    "id": "garment_outer_preppy_camel_073",
+    "kind": "garment",
+    "slot": "outer",
+    "style": "preppy",
+    "color": "camel",
+    "name": "Camel trench coat",
+    "prompt_en": "camel classic double-breasted trench coat",
+    "tags": [
+      "wardrobe-catalogue",
+      "outer",
+      "trench",
+      "coat",
+      "camel",
+      "outerwear",
+      "classic"
+    ],
+    "img": "",
+    "thumb": ""
+  },
+  {
+    "id": "garment_outer_preppy_navy_074",
+    "kind": "garment",
+    "slot": "outer",
+    "style": "preppy",
+    "color": "navy",
+    "name": "Navy pea coat",
+    "prompt_en": "navy wool pea coat with gold buttons",
+    "tags": [
+      "wardrobe-catalogue",
+      "outer",
+      "coat",
+      "navy",
+      "pea",
+      "wool",
+      "gold",
+      "outerwear"
+    ],
+    "img": "",
+    "thumb": ""
+  },
+  {
+    "id": "garment_outer_rain_yellow_085",
+    "kind": "garment",
+    "slot": "outer",
+    "style": "rain",
+    "color": "yellow",
+    "name": "Yellow raincoat",
+    "prompt_en": "bright yellow hooded waterproof raincoat",
+    "tags": [
+      "wardrobe-catalogue",
+      "outer",
+      "raincoat",
+      "yellow",
+      "hooded",
+      "waterproof",
+      "outerwear"
+    ],
+    "img": "",
+    "thumb": ""
+  },
+  {
+    "id": "garment_outer_romantic_blush_084",
+    "kind": "garment",
+    "slot": "outer",
+    "style": "romantic",
+    "color": "blush",
+    "name": "Blush tweed jacket",
+    "prompt_en": "blush pink textured tweed jacket",
+    "tags": [
+      "wardrobe-catalogue",
+      "outer",
+      "jacket",
+      "tweed",
+      "blush",
+      "pink",
+      "outerwear",
+      "romantic"
+    ],
+    "img": "",
+    "thumb": ""
+  },
+  {
+    "id": "garment_outer_sporty_red_075",
+    "kind": "garment",
+    "slot": "outer",
+    "style": "sporty",
+    "color": "red",
+    "name": "Red windbreaker",
+    "prompt_en": "red lightweight zip windbreaker",
+    "tags": [
+      "wardrobe-catalogue",
+      "outer",
+      "windbreaker",
+      "red",
+      "lightweight",
+      "zip",
+      "outerwear"
+    ],
+    "img": "",
+    "thumb": ""
+  },
+  {
+    "id": "garment_outer_sporty_white_076",
+    "kind": "garment",
+    "slot": "outer",
+    "style": "sporty",
+    "color": "white",
+    "name": "White track jacket",
+    "prompt_en": "white athletic track jacket with stripes",
+    "tags": [
+      "wardrobe-catalogue",
+      "outer",
+      "track",
+      "jacket",
+      "athletic",
+      "white",
+      "outerwear"
+    ],
+    "img": "",
+    "thumb": ""
+  },
+  {
+    "id": "garment_outer_streetwear_black_072",
+    "kind": "garment",
+    "slot": "outer",
+    "style": "streetwear",
+    "color": "black",
+    "name": "Black bomber",
+    "prompt_en": "black satin bomber jacket with rib cuffs",
+    "tags": [
+      "wardrobe-catalogue",
+      "outer",
+      "bomber",
+      "jacket",
+      "satin",
+      "rib",
+      "cuffs",
+      "outerwear"
+    ],
+    "img": "",
+    "thumb": ""
+  },
+  {
+    "id": "garment_outer_streetwear_olive_071",
+    "kind": "garment",
+    "slot": "outer",
+    "style": "streetwear",
+    "color": "olive",
+    "name": "Olive parka",
+    "prompt_en": "olive green hooded parka with fur trim",
+    "tags": [
+      "wardrobe-catalogue",
+      "outer",
+      "parka",
+      "hooded",
+      "fur trim",
+      "outerwear",
+      "olive"
+    ],
+    "img": "",
+    "thumb": ""
+  },
+  {
+    "id": "garment_outer_vintage_plaid_082",
+    "kind": "garment",
+    "slot": "outer",
+    "style": "vintage",
+    "color": "plaid",
+    "name": "Plaid shacket",
+    "prompt_en": "red plaid flannel shacket",
+    "tags": [
+      "wardrobe-catalogue",
+      "outer",
+      "plaid",
+      "shacket",
+      "flannel",
+      "outerwear",
+      "vintage"
+    ],
+    "img": "",
+    "thumb": ""
+  },
+  {
+    "id": "garment_outer_winter_burgundy_086",
+    "kind": "garment",
+    "slot": "outer",
+    "style": "winter",
+    "color": "burgundy",
+    "name": "Burgundy puffer",
+    "prompt_en": "burgundy quilted long puffer coat",
+    "tags": [
+      "wardrobe-catalogue",
+      "outer",
+      "puffer",
+      "coat",
+      "burgundy",
+      "winter",
+      "outerwear"
+    ],
+    "img": "",
+    "thumb": ""
+  },
+  {
+    "id": "garment_outer_workwear_tan_081",
+    "kind": "garment",
+    "slot": "outer",
+    "style": "workwear",
+    "color": "tan",
+    "name": "Tan chore coat",
+    "prompt_en": "tan canvas chore coat with patch pockets",
+    "tags": [
+      "wardrobe-catalogue",
+      "outer",
+      "chore coat",
+      "canvas",
+      "patch pockets",
+      "outerwear",
+      "tan"
+    ],
+    "img": "",
+    "thumb": ""
+  },
+  {
+    "id": "garment_shoes_bohemian_brown_100",
+    "kind": "garment",
+    "slot": "shoes",
+    "style": "bohemian",
+    "color": "brown",
+    "name": "Brown fringe boots",
+    "prompt_en": "brown suede ankle boots with fringe detail",
+    "tags": [
+      "wardrobe-catalogue",
+      "shoes",
+      "boots",
+      "suede",
+      "fringe",
+      "ankle"
+    ],
+    "img": "",
+    "thumb": ""
+  },
+  {
+    "id": "garment_shoes_bohemian_tan_099",
+    "kind": "garment",
+    "slot": "shoes",
+    "style": "bohemian",
+    "color": "tan",
+    "name": "Tan gladiator sandals",
+    "prompt_en": "tan leather gladiator flat sandals",
+    "tags": [
+      "wardrobe-catalogue",
+      "shoes",
+      "sandals",
+      "gladiator",
+      "leather",
+      "tan"
+    ],
+    "img": "",
+    "thumb": ""
+  },
+  {
+    "id": "garment_shoes_casual_black_088",
+    "kind": "garment",
+    "slot": "shoes",
+    "style": "casual",
+    "color": "black",
+    "name": "Black canvas sneakers",
+    "prompt_en": "black canvas low-top sneakers",
+    "tags": [
+      "wardrobe-catalogue",
+      "shoes",
+      "sneakers",
+      "canvas",
+      "low-top",
+      "black"
+    ],
+    "img": "",
+    "thumb": ""
+  },
+  {
+    "id": "garment_shoes_casual_white_087",
+    "kind": "garment",
+    "slot": "shoes",
+    "style": "casual",
+    "color": "white",
+    "name": "White sneakers",
+    "prompt_en": "clean white leather low-top sneakers",
+    "tags": [
+      "wardrobe-catalogue",
+      "shoes",
+      "sneakers",
+      "white",
+      "leather",
+      "low-top"
+    ],
+    "img": "",
+    "thumb": ""
+  },
+  {
+    "id": "garment_shoes_elegant_black_098",
+    "kind": "garment",
+    "slot": "shoes",
+    "style": "elegant",
+    "color": "black",
+    "name": "Black ankle boots",
+    "prompt_en": "black suede pointed ankle boots with stiletto heel",
+    "tags": [
+      "wardrobe-catalogue",
+      "shoes",
+      "boots",
+      "suede",
+      "ankle",
+      "stiletto"
+    ],
+    "img": "",
+    "thumb": ""
+  },
+  {
+    "id": "garment_shoes_elegant_silver_097",
+    "kind": "garment",
+    "slot": "shoes",
+    "style": "elegant",
+    "color": "silver",
+    "name": "Silver strappy heels",
+    "prompt_en": "silver metallic strappy high-heel sandals",
+    "tags": [
+      "wardrobe-catalogue",
+      "shoes",
+      "heels",
+      "strappy",
+      "silver",
+      "metallic"
+    ],
+    "img": "",
+    "thumb": ""
+  },
+  {
+    "id": "garment_shoes_formal_black_089",
+    "kind": "garment",
+    "slot": "shoes",
+    "style": "formal",
+    "color": "black",
+    "name": "Black pumps",
+    "prompt_en": "black patent leather pointed-toe pumps",
+    "tags": [
+      "wardrobe-catalogue",
+      "shoes",
+      "pumps",
+      "patent",
+      "leather",
+      "formal"
+    ],
+    "img": "",
+    "thumb": ""
+  },
+  {
+    "id": "garment_shoes_formal_nude_090",
+    "kind": "garment",
+    "slot": "shoes",
+    "style": "formal",
+    "color": "nude",
+    "name": "Nude stilettos",
+    "prompt_en": "nude beige suede stiletto heels",
+    "tags": [
+      "wardrobe-catalogue",
+      "shoes",
+      "stilettos",
+      "suede",
+      "heels",
+      "nude"
+    ],
+    "img": "",
+    "thumb": ""
+  },
+  {
+    "id": "garment_shoes_minimal_white_101",
+    "kind": "garment",
+    "slot": "shoes",
+    "style": "minimal",
+    "color": "white",
+    "name": "White mules",
+    "prompt_en": "white leather slip-on mule heels",
+    "tags": [
+      "wardrobe-catalogue",
+      "shoes",
+      "mules",
+      "leather",
+      "white",
+      "slip-on"
+    ],
+    "img": "",
+    "thumb": ""
+  },
+  {
+    "id": "garment_shoes_preppy_brown_093",
+    "kind": "garment",
+    "slot": "shoes",
+    "style": "preppy",
+    "color": "brown",
+    "name": "Brown loafers",
+    "prompt_en": "brown polished leather penny loafers",
+    "tags": [
+      "wardrobe-catalogue",
+      "shoes",
+      "loafers",
+      "brown",
+      "leather",
+      "preppy"
+    ],
+    "img": "",
+    "thumb": ""
+  },
+  {
+    "id": "garment_shoes_preppy_navy_094",
+    "kind": "garment",
+    "slot": "shoes",
+    "style": "preppy",
+    "color": "navy",
+    "name": "Navy boat shoes",
+    "prompt_en": "navy canvas boat shoes with white soles",
+    "tags": [
+      "wardrobe-catalogue",
+      "shoes",
+      "boat shoes",
+      "navy",
+      "canvas",
+      "preppy"
+    ],
+    "img": "",
+    "thumb": ""
+  },
+  {
+    "id": "garment_shoes_rain_black_104",
+    "kind": "garment",
+    "slot": "shoes",
+    "style": "rain",
+    "color": "black",
+    "name": "Black rain boots",
+    "prompt_en": "black rubber knee-high rain boots",
+    "tags": [
+      "wardrobe-catalogue",
+      "shoes",
+      "rain boots",
+      "knee-high",
+      "rubber",
+      "wardrobe"
+    ],
+    "img": "",
+    "thumb": ""
+  },
+  {
+    "id": "garment_shoes_romantic_blush_103",
+    "kind": "garment",
+    "slot": "shoes",
+    "style": "romantic",
+    "color": "blush",
+    "name": "Blush ballet flats",
+    "prompt_en": "blush pink satin ballet flats with bow",
+    "tags": [
+      "wardrobe-catalogue",
+      "shoes",
+      "ballet flats",
+      "satin",
+      "bow",
+      "blush"
+    ],
+    "img": "",
+    "thumb": ""
+  },
+  {
+    "id": "garment_shoes_sporty_neon_095",
+    "kind": "garment",
+    "slot": "shoes",
+    "style": "sporty",
+    "color": "neon",
+    "name": "Neon running shoes",
+    "prompt_en": "neon pink and gray lightweight running shoes",
+    "tags": [
+      "wardrobe-catalogue",
+      "shoes",
+      "running",
+      "neon",
+      "pink",
+      "gray"
+    ],
+    "img": "",
+    "thumb": ""
+  },
+  {
+    "id": "garment_shoes_sporty_white_096",
+    "kind": "garment",
+    "slot": "shoes",
+    "style": "sporty",
+    "color": "white",
+    "name": "White trainers",
+    "prompt_en": "white mesh cross-training shoes",
+    "tags": [
+      "wardrobe-catalogue",
+      "shoes",
+      "trainers",
+      "mesh",
+      "cross-training",
+      "white"
+    ],
+    "img": "",
+    "thumb": ""
+  },
+  {
+    "id": "garment_shoes_streetwear_black_092",
+    "kind": "garment",
+    "slot": "shoes",
+    "style": "streetwear",
+    "color": "black",
+    "name": "Black combat boots",
+    "prompt_en": "black lace-up leather combat boots",
+    "tags": [
+      "wardrobe-catalogue",
+      "shoes",
+      "combat",
+      "boots",
+      "lace-up",
+      "leather"
+    ],
+    "img": "",
+    "thumb": ""
+  },
+  {
+    "id": "garment_shoes_streetwear_white_091",
+    "kind": "garment",
+    "slot": "shoes",
+    "style": "streetwear",
+    "color": "white",
+    "name": "Chunky white trainers",
+    "prompt_en": "white chunky sole fashion trainers",
+    "tags": [
+      "wardrobe-catalogue",
+      "shoes",
+      "trainers",
+      "chunky",
+      "fashion",
+      "white"
+    ],
+    "img": "",
+    "thumb": ""
+  },
+  {
+    "id": "garment_shoes_summer_woven_105",
+    "kind": "garment",
+    "slot": "shoes",
+    "style": "summer",
+    "color": "woven",
+    "name": "Woven espadrilles",
+    "prompt_en": "natural woven wedge espadrille sandals",
+    "tags": [
+      "wardrobe-catalogue",
+      "shoes",
+      "espadrilles",
+      "sandals",
+      "woven",
+      "summer"
+    ],
+    "img": "",
+    "thumb": ""
+  },
+  {
+    "id": "garment_shoes_vintage_oxblood_102",
+    "kind": "garment",
+    "slot": "shoes",
+    "style": "vintage",
+    "color": "oxblood",
+    "name": "Oxblood brogues",
+    "prompt_en": "oxblood leather wingtip brogues",
+    "tags": [
+      "wardrobe-catalogue",
+      "shoes",
+      "brogues",
+      "wingtip",
+      "leather",
+      "oxblood"
+    ],
+    "img": "",
+    "thumb": ""
+  },
+  {
+    "id": "garment_shoes_winter_gray_106",
+    "kind": "garment",
+    "slot": "shoes",
+    "style": "winter",
+    "color": "gray",
+    "name": "Gray snow boots",
+    "prompt_en": "gray insulated lace-up snow boots",
+    "tags": [
+      "wardrobe-catalogue",
+      "shoes",
+      "snow boots",
+      "winter",
+      "gray",
+      "insulated",
+      "lace-up"
+    ],
+    "img": "",
+    "thumb": ""
+  },
+  {
+    "id": "garment_top_bohemian_rust_016",
+    "kind": "garment",
+    "slot": "top",
+    "style": "bohemian",
+    "color": "rust",
+    "name": "Rust off-shoulder top",
+    "prompt_en": "rust-colored off-shoulder peasant top",
+    "tags": [
+      "wardrobe-catalogue",
+      "top",
+      "rust",
+      "off-shoulder",
+      "peasant",
+      "bohemian"
+    ],
+    "img": "/img/a543a8909d18.webp",
+    "thumb": "/img/8028a50718f8.webp"
+  },
+  {
+    "id": "garment_top_bohemian_white_015",
+    "kind": "garment",
+    "slot": "top",
+    "style": "bohemian",
+    "color": "white",
+    "name": "White lace peasant top",
+    "prompt_en": "white embroidered lace peasant blouse with bell sleeves",
+    "tags": [
+      "wardrobe-catalogue",
+      "top",
+      "lace",
+      "peasant",
+      "blouse",
+      "embroidered",
+      "bell sleeves"
+    ],
+    "img": "/img/7ec8a2ae6c49.webp",
+    "thumb": "/img/b8acda6bb05e.webp"
+  },
+  {
+    "id": "garment_top_casual_beige_004",
+    "kind": "garment",
+    "slot": "top",
+    "style": "casual",
+    "color": "beige",
+    "name": "Beige linen shirt",
+    "prompt_en": "beige lightweight linen button-down shirt, sleeves rolled",
+    "tags": [
+      "wardrobe-catalogue",
+      "top",
+      "linen",
+      "shirt",
+      "button-down",
+      "rolled sleeves",
+      "wardrobe"
+    ],
+    "img": "/img/5722ffe0d083.webp",
+    "thumb": "/img/cec19fec1e26.webp"
+  },
+  {
+    "id": "garment_top_casual_black_001",
+    "kind": "garment",
+    "slot": "top",
+    "style": "casual",
+    "color": "black",
+    "name": "Black fitted tee",
+    "prompt_en": "black fitted cotton t-shirt with short sleeves",
+    "tags": [
+      "wardrobe-catalogue",
+      "top",
+      "tee",
+      "t-shirt",
+      "fitted",
+      "cotton",
+      "black"
+    ],
+    "img": "/img/b8a66410e12c.webp",
+    "thumb": "/img/3a549d26f0b6.webp"
+  },
+  {
+    "id": "garment_top_casual_gray_003",
+    "kind": "garment",
+    "slot": "top",
+    "style": "casual",
+    "color": "gray",
+    "name": "Heather gray tee",
+    "prompt_en": "heather gray jersey t-shirt",
+    "tags": [
+      "wardrobe-catalogue",
+      "top",
+      "tee",
+      "t-shirt",
+      "jersey",
+      "heather",
+      "gray",
+      "wardrobe"
+    ],
+    "img": "/img/9236581db9d6.webp",
+    "thumb": "/img/63938e716b52.webp"
+  },
+  {
+    "id": "garment_top_casual_navy_002",
+    "kind": "garment",
+    "slot": "top",
+    "style": "casual",
+    "color": "navy",
+    "name": "Navy stripe tee",
+    "prompt_en": "navy and white horizontal stripe cotton t-shirt",
+    "tags": [
+      "wardrobe-catalogue",
+      "top",
+      "t-shirt",
+      "navy",
+      "stripe",
+      "casual"
+    ],
+    "img": "/img/492367a38f60.webp",
+    "thumb": "/img/fab5c9a7dcdb.webp"
+  },
+  {
+    "id": "garment_top_casual_white_000",
+    "kind": "garment",
+    "slot": "top",
+    "style": "casual",
+    "color": "white",
+    "name": "White crew-neck tee",
+    "prompt_en": "plain white cotton crew-neck t-shirt, relaxed fit",
+    "tags": [
+      "wardrobe-catalogue",
+      "top",
+      "tee",
+      "t-shirt",
+      "crew-neck",
+      "white",
+      "casual"
+    ],
+    "img": "/img/ba13bb0b810f.webp",
+    "thumb": "/img/7446a6fc2c3d.webp"
+  },
+  {
+    "id": "garment_top_elegant_champagne_018",
+    "kind": "garment",
+    "slot": "top",
+    "style": "elegant",
+    "color": "champagne",
+    "name": "Champagne cowl blouse",
+    "prompt_en": "champagne silk cowl-neck blouse",
+    "tags": [
+      "wardrobe-catalogue",
+      "top",
+      "blouse",
+      "cowl-neck",
+      "silk",
+      "champagne",
+      "elegant"
+    ],
+    "img": "/img/067b2fe685e0.webp",
+    "thumb": "/img/a532cbc65b91.webp"
+  },
+  {
+    "id": "garment_top_elegant_emerald_017",
+    "kind": "garment",
+    "slot": "top",
+    "style": "elegant",
+    "color": "emerald",
+    "name": "Emerald satin camisole",
+    "prompt_en": "emerald green satin camisole with thin straps",
+    "tags": [
+      "wardrobe-catalogue",
+      "top",
+      "camisole",
+      "satin",
+      "emerald",
+      "thin straps"
+    ],
+    "img": "/img/8489ac2b9a77.webp",
+    "thumb": "/img/0ac7ea14c848.webp"
+  },
+  {
+    "id": "garment_top_formal_black_007",
+    "kind": "garment",
+    "slot": "top",
+    "style": "formal",
+    "color": "black",
+    "name": "Black silk blouse",
+    "prompt_en": "black silk blouse with subtle sheen and long sleeves",
+    "tags": [
+      "wardrobe-catalogue",
+      "top",
+      "blouse",
+      "silk",
+      "sheen",
+      "long sleeves"
+    ],
+    "img": "/img/5b0f5737d284.webp",
+    "thumb": "/img/2130a2b8a9c1.webp"
+  },
+  {
+    "id": "garment_top_formal_light_blue_006",
+    "kind": "garment",
+    "slot": "top",
+    "style": "formal",
+    "color": "light_blue",
+    "name": "Light blue dress shirt",
+    "prompt_en": "light blue cotton dress shirt, tailored fit",
+    "tags": [
+      "wardrobe-catalogue",
+      "top",
+      "dress shirt",
+      "cotton",
+      "tailored",
+      "wardrobe"
+    ],
+    "img": "/img/fbd25a3399ee.webp",
+    "thumb": "/img/20ea33faadef.webp"
+  },
+  {
+    "id": "garment_top_formal_white_005",
+    "kind": "garment",
+    "slot": "top",
+    "style": "formal",
+    "color": "white",
+    "name": "White oxford shirt",
+    "prompt_en": "crisp white oxford cotton dress shirt, buttoned collar",
+    "tags": [
+      "wardrobe-catalogue",
+      "top",
+      "shirt",
+      "oxford",
+      "white",
+      "buttoned",
+      "dress"
+    ],
+    "img": "/img/6fdf69ac3e38.webp",
+    "thumb": "/img/60de41c0de7d.webp"
+  },
+  {
+    "id": "garment_top_minimal_black_023",
+    "kind": "garment",
+    "slot": "top",
+    "style": "minimal",
+    "color": "black",
+    "name": "Black bodysuit",
+    "prompt_en": "black matte jersey bodysuit with square neckline",
+    "tags": [
+      "wardrobe-catalogue",
+      "top",
+      "bodysuit",
+      "black",
+      "jersey",
+      "square neckline",
+      "minimal",
+      "wardrobe"
+    ],
+    "img": "/img/f5cf3ee4fcd3.webp",
+    "thumb": "/img/fa1e73480422.webp"
+  },
+  {
+    "id": "garment_top_minimal_white_024",
+    "kind": "garment",
+    "slot": "top",
+    "style": "minimal",
+    "color": "white",
+    "name": "White tank bodysuit",
+    "prompt_en": "white fitted tank bodysuit",
+    "tags": [
+      "wardrobe-catalogue",
+      "top",
+      "bodysuit",
+      "tank",
+      "white",
+      "fitted",
+      "wardrobe"
+    ],
+    "img": "/img/d2f2358dd016.webp",
+    "thumb": "/img/e8e1132e47f3.webp"
+  },
+  {
+    "id": "garment_top_preppy_cream_012",
+    "kind": "garment",
+    "slot": "top",
+    "style": "preppy",
+    "color": "cream",
+    "name": "Cream turtleneck",
+    "prompt_en": "cream fine-knit turtleneck sweater",
+    "tags": [
+      "wardrobe-catalogue",
+      "top",
+      "turtleneck",
+      "sweater",
+      "cream",
+      "wardrobe"
+    ],
+    "img": "/img/678df000686c.webp",
+    "thumb": "/img/372ea28c13bb.webp"
+  },
+  {
+    "id": "garment_top_preppy_navy_011",
+    "kind": "garment",
+    "slot": "top",
+    "style": "preppy",
+    "color": "navy",
+    "name": "Navy cable-knit sweater",
+    "prompt_en": "navy cable-knit wool sweater",
+    "tags": [
+      "wardrobe-catalogue",
+      "top",
+      "sweater",
+      "cable-knit",
+      "navy",
+      "wardrobe"
+    ],
+    "img": "/img/3a038bbd7862.webp",
+    "thumb": "/img/1b5d944c2818.webp"
+  },
+  {
+    "id": "garment_top_romantic_blush_021",
+    "kind": "garment",
+    "slot": "top",
+    "style": "romantic",
+    "color": "blush",
+    "name": "Blush puff-sleeve blouse",
+    "prompt_en": "blush pink cotton blouse with puff sleeves",
+    "tags": [
+      "wardrobe-catalogue",
+      "top",
+      "blouse",
+      "puff-sleeve",
+      "cotton",
+      "romantic"
+    ],
+    "img": "/img/ce16f22a8ae5.webp",
+    "thumb": "/img/b42ffa29f5f6.webp"
+  },
+  {
+    "id": "garment_top_romantic_ivory_022",
+    "kind": "garment",
+    "slot": "top",
+    "style": "romantic",
+    "color": "ivory",
+    "name": "Ivory lace top",
+    "prompt_en": "ivory floral lace overlay top",
+    "tags": [
+      "wardrobe-catalogue",
+      "top",
+      "lace",
+      "ivory",
+      "floral",
+      "romantic"
+    ],
+    "img": "/img/e3fc6c3036c2.webp",
+    "thumb": "/img/e8763af37cb4.webp"
+  },
+  {
+    "id": "garment_top_sporty_black_014",
+    "kind": "garment",
+    "slot": "top",
+    "style": "sporty",
+    "color": "black",
+    "name": "Black sports bra top",
+    "prompt_en": "black fitted sports crop top",
+    "tags": [
+      "wardrobe-catalogue",
+      "top",
+      "sports bra",
+      "crop top",
+      "black",
+      "wardrobe"
+    ],
+    "img": "/img/d5b68b7704c7.webp",
+    "thumb": "/img/4714b07bbe25.webp"
+  },
+  {
+    "id": "garment_top_sporty_white_013",
+    "kind": "garment",
+    "slot": "top",
+    "style": "sporty",
+    "color": "white",
+    "name": "White athletic tank",
+    "prompt_en": "white moisture-wicking athletic tank top",
+    "tags": [
+      "wardrobe-catalogue",
+      "top",
+      "tank",
+      "athletic",
+      "moisture-wicking",
+      "wardrobe"
+    ],
+    "img": "/img/1b1aa78e3916.webp",
+    "thumb": "/img/4c76258bf9e4.webp"
+  },
+  {
+    "id": "garment_top_streetwear_black_008",
+    "kind": "garment",
+    "slot": "top",
+    "style": "streetwear",
+    "color": "black",
+    "name": "Black oversized hoodie",
+    "prompt_en": "black oversized cotton hoodie with kangaroo pocket",
+    "tags": [
+      "wardrobe-catalogue",
+      "top",
+      "hoodie",
+      "oversized",
+      "cotton",
+      "kangaroo",
+      "pocket"
+    ],
+    "img": "/img/51da522e8bac.webp",
+    "thumb": "/img/df82f7906644.webp"
+  },
+  {
+    "id": "garment_top_streetwear_gray_009",
+    "kind": "garment",
+    "slot": "top",
+    "style": "streetwear",
+    "color": "gray",
+    "name": "Charcoal zip hoodie",
+    "prompt_en": "charcoal gray zip-front hoodie",
+    "tags": [
+      "wardrobe-catalogue",
+      "top",
+      "hoodie",
+      "zip-front",
+      "charcoal",
+      "gray",
+      "wardrobe"
+    ],
+    "img": "/img/9812397aec06.webp",
+    "thumb": "/img/e7436d6a6928.webp"
+  },
+  {
+    "id": "garment_top_streetwear_red_010",
+    "kind": "garment",
+    "slot": "top",
+    "style": "streetwear",
+    "color": "red",
+    "name": "Red graphic sweatshirt",
+    "prompt_en": "red crew-neck sweatshirt with minimal chest print",
+    "tags": [
+      "wardrobe-catalogue",
+      "top",
+      "sweatshirt",
+      "red",
+      "graphic",
+      "crew-neck"
+    ],
+    "img": "/img/41c304b5b90a.webp",
+    "thumb": "/img/83401dc7fb18.webp"
+  },
+  {
+    "id": "garment_top_vintage_burgundy_026",
+    "kind": "garment",
+    "slot": "top",
+    "style": "vintage",
+    "color": "burgundy",
+    "name": "Burgundy cardigan",
+    "prompt_en": "burgundy wool button cardigan",
+    "tags": [
+      "wardrobe-catalogue",
+      "top",
+      "cardigan",
+      "wool",
+      "button",
+      "burgundy",
+      "vintage",
+      "wardrobe"
+    ],
+    "img": "/img/9610722e97fb.webp",
+    "thumb": "/img/116589dfeaf0.webp"
+  },
+  {
+    "id": "garment_top_vintage_mustard_025",
+    "kind": "garment",
+    "slot": "top",
+    "style": "vintage",
+    "color": "mustard",
+    "name": "Mustard knit vest",
+    "prompt_en": "mustard yellow vintage knit sweater vest over white tee",
+    "tags": [
+      "wardrobe-catalogue",
+      "top",
+      "vest",
+      "sweater",
+      "knit",
+      "mustard",
+      "vintage"
+    ],
+    "img": "/img/c34587d80d99.webp",
+    "thumb": "/img/15cb920a4983.webp"
+  },
+  {
+    "id": "garment_top_workwear_denim_019",
+    "kind": "garment",
+    "slot": "top",
+    "style": "workwear",
+    "color": "denim",
+    "name": "Denim chambray shirt",
+    "prompt_en": "medium wash denim chambray work shirt",
+    "tags": [
+      "wardrobe-catalogue",
+      "top",
+      "denim",
+      "chambray",
+      "shirt",
+      "workwear"
+    ],
+    "img": "/img/3dd392f5babb.webp",
+    "thumb": "/img/b55daef14c2d.webp"
+  },
+  {
+    "id": "garment_top_workwear_olive_020",
+    "kind": "garment",
+    "slot": "top",
+    "style": "workwear",
+    "color": "olive",
+    "name": "Olive utility shirt",
+    "prompt_en": "olive green utility shirt with chest pockets",
+    "tags": [
+      "wardrobe-catalogue",
+      "top",
+      "utility",
+      "shirt",
+      "chest pockets",
+      "olive"
+    ],
+    "img": "/img/9ba0bb1a8305.webp",
+    "thumb": "/img/5b7cfa79d529.webp"
+  },
+  {
+    "id": "hair_hair_bohemian_blonde_144",
+    "kind": "hair",
+    "slot": "hair",
+    "style": "bohemian",
+    "color": "blonde",
+    "name": "Festival braids",
+    "prompt_en": "blonde hair with small braids and loose waves",
+    "tags": [
+      "wardrobe-catalogue",
+      "hair",
+      "festival",
+      "braids",
+      "blonde",
+      "waves"
+    ],
+    "img": "",
+    "thumb": ""
+  },
+  {
+    "id": "hair_hair_bohemian_dark_143",
+    "kind": "hair",
+    "slot": "hair",
+    "style": "bohemian",
+    "color": "dark",
+    "name": "Boho crown braid",
+    "prompt_en": "dark hair in a loose crown braid with wisps",
+    "tags": [
+      "wardrobe-catalogue",
+      "hair",
+      "boho",
+      "crown",
+      "braid",
+      "dark",
+      "wisps"
+    ],
+    "img": "",
+    "thumb": ""
+  },
+  {
+    "id": "hair_hair_casual_black_131",
+    "kind": "hair",
+    "slot": "hair",
+    "style": "casual",
+    "color": "black",
+    "name": "Messy black bun",
+    "prompt_en": "casual messy high black bun with loose strands",
+    "tags": [
+      "wardrobe-catalogue",
+      "hair",
+      "messy",
+      "bun",
+      "black",
+      "casual"
+    ],
+    "img": "",
+    "thumb": ""
+  },
+  {
+    "id": "hair_hair_casual_blonde_133",
+    "kind": "hair",
+    "slot": "hair",
+    "style": "casual",
+    "color": "blonde",
+    "name": "Beach blonde waves",
+    "prompt_en": "tousled beach blonde waves, middle part",
+    "tags": [
+      "wardrobe-catalogue",
+      "hair",
+      "beach",
+      "blonde",
+      "waves",
+      "tousled"
+    ],
+    "img": "",
+    "thumb": ""
+  },
+  {
+    "id": "hair_hair_casual_brown_132",
+    "kind": "hair",
+    "slot": "hair",
+    "style": "casual",
+    "color": "brown",
+    "name": "Textured lob",
+    "prompt_en": "chin-length textured brown lob haircut",
+    "tags": [
+      "wardrobe-catalogue",
+      "hair",
+      "textured",
+      "lob",
+      "haircut",
+      "brown",
+      "chin-length"
+    ],
+    "img": "",
+    "thumb": ""
+  },
+  {
+    "id": "hair_hair_classic_auburn_130",
+    "kind": "hair",
+    "slot": "hair",
+    "style": "classic",
+    "color": "auburn",
+    "name": "Auburn side part",
+    "prompt_en": "auburn hair with deep side part, tucked behind ear",
+    "tags": [
+      "wardrobe-catalogue",
+      "hair",
+      "auburn",
+      "side part",
+      "classic",
+      "tucked"
+    ],
+    "img": "",
+    "thumb": ""
+  },
+  {
+    "id": "hair_hair_classic_black_127",
+    "kind": "hair",
+    "slot": "hair",
+    "style": "classic",
+    "color": "black",
+    "name": "Sleek black ponytail",
+    "prompt_en": "sleek high black ponytail with middle part",
+    "tags": [
+      "wardrobe-catalogue",
+      "hair",
+      "ponytail",
+      "sleek",
+      "black",
+      "middle part"
+    ],
+    "img": "/img/7980c7a263bc.webp",
+    "thumb": "/img/404eb40c0b40.webp"
+  },
+  {
+    "id": "hair_hair_classic_blonde_129",
+    "kind": "hair",
+    "slot": "hair",
+    "style": "classic",
+    "color": "blonde",
+    "name": "Honey blonde waves",
+    "prompt_en": "shoulder-length honey blonde soft waves",
+    "tags": [
+      "wardrobe-catalogue",
+      "hair",
+      "blonde",
+      "waves",
+      "shoulder-length",
+      "classic"
+    ],
+    "img": "",
+    "thumb": ""
+  },
+  {
+    "id": "hair_hair_classic_brown_128",
+    "kind": "hair",
+    "slot": "hair",
+    "style": "classic",
+    "color": "brown",
+    "name": "Chestnut low bun",
+    "prompt_en": "smooth chestnut brown low chignon bun",
+    "tags": [
+      "wardrobe-catalogue",
+      "hair",
+      "bun",
+      "chignon",
+      "low",
+      "smooth",
+      "chestnut"
+    ],
+    "img": "",
+    "thumb": ""
+  },
+  {
+    "id": "hair_hair_editorial_platinum_151",
+    "kind": "hair",
+    "slot": "hair",
+    "style": "editorial",
+    "color": "platinum",
+    "name": "Wet-look slick back",
+    "prompt_en": "platinum hair slicked back in wet-look editorial style",
+    "tags": [
+      "wardrobe-catalogue",
+      "hair",
+      "platinum",
+      "slicked",
+      "wet-look",
+      "editorial"
+    ],
+    "img": "",
+    "thumb": ""
+  },
+  {
+    "id": "hair_hair_elegant_black_145",
+    "kind": "hair",
+    "slot": "hair",
+    "style": "elegant",
+    "color": "black",
+    "name": "Sleek low pony",
+    "prompt_en": "sleek black low ponytail at the nape",
+    "tags": [
+      "wardrobe-catalogue",
+      "hair",
+      "sleek",
+      "ponytail",
+      "low",
+      "black",
+      "elegant"
+    ],
+    "img": "",
+    "thumb": ""
+  },
+  {
+    "id": "hair_hair_elegant_silver_146",
+    "kind": "hair",
+    "slot": "hair",
+    "style": "elegant",
+    "color": "silver",
+    "name": "Silver bob",
+    "prompt_en": "chin-length silver gray sleek bob",
+    "tags": [
+      "wardrobe-catalogue",
+      "hair",
+      "silver",
+      "bob",
+      "sleek",
+      "elegant"
+    ],
+    "img": "",
+    "thumb": ""
+  },
+  {
+    "id": "hair_hair_formal_black_134",
+    "kind": "hair",
+    "slot": "hair",
+    "style": "formal",
+    "color": "black",
+    "name": "Polished black updo",
+    "prompt_en": "polished black hair swept into a low twisted updo",
+    "tags": [
+      "wardrobe-catalogue",
+      "hair",
+      "updo",
+      "polished",
+      "black",
+      "formal"
+    ],
+    "img": "",
+    "thumb": ""
+  },
+  {
+    "id": "hair_hair_formal_dark_brown_135",
+    "kind": "hair",
+    "slot": "hair",
+    "style": "formal",
+    "color": "dark_brown",
+    "name": "Hollywood waves",
+    "prompt_en": "dark brown Hollywood glamour waves, side part",
+    "tags": [
+      "wardrobe-catalogue",
+      "hair",
+      "hollywood",
+      "glamour",
+      "waves",
+      "side part"
+    ],
+    "img": "",
+    "thumb": ""
+  },
+  {
+    "id": "hair_hair_formal_updo_136",
+    "kind": "hair",
+    "slot": "hair",
+    "style": "formal",
+    "color": "updo",
+    "name": "Elegant braided updo",
+    "prompt_en": "intricate braided updo with delicate face-framing tendrils",
+    "tags": [
+      "wardrobe-catalogue",
+      "hair",
+      "braided",
+      "updo",
+      "elegant",
+      "tendrils",
+      "formal"
+    ],
+    "img": "",
+    "thumb": ""
+  },
+  {
+    "id": "hair_hair_minimal_black_149",
+    "kind": "hair",
+    "slot": "hair",
+    "style": "minimal",
+    "color": "black",
+    "name": "Straight blunt bob",
+    "prompt_en": "sharp black blunt bob at the jawline",
+    "tags": [
+      "wardrobe-catalogue",
+      "hair",
+      "bob",
+      "straight",
+      "blunt",
+      "minimal"
+    ],
+    "img": "",
+    "thumb": ""
+  },
+  {
+    "id": "hair_hair_minimal_brown_150",
+    "kind": "hair",
+    "slot": "hair",
+    "style": "minimal",
+    "color": "brown",
+    "name": "Center-part straight",
+    "prompt_en": "long straight brown hair with center part",
+    "tags": [
+      "wardrobe-catalogue",
+      "hair",
+      "straight",
+      "brown",
+      "center-part",
+      "long"
+    ],
+    "img": "",
+    "thumb": ""
+  },
+  {
+    "id": "hair_hair_romantic_brunette_141",
+    "kind": "hair",
+    "slot": "hair",
+    "style": "romantic",
+    "color": "brunette",
+    "name": "Romantic curls",
+    "prompt_en": "long brunette loose romantic curls",
+    "tags": [
+      "wardrobe-catalogue",
+      "hair",
+      "curls",
+      "brunette",
+      "romantic",
+      "long"
+    ],
+    "img": "",
+    "thumb": ""
+  },
+  {
+    "id": "hair_hair_romantic_red_142",
+    "kind": "hair",
+    "slot": "hair",
+    "style": "romantic",
+    "color": "red",
+    "name": "Soft red waves",
+    "prompt_en": "long soft copper-red waves",
+    "tags": [
+      "wardrobe-catalogue",
+      "hair",
+      "soft",
+      "waves",
+      "red",
+      "copper"
+    ],
+    "img": "",
+    "thumb": ""
+  },
+  {
+    "id": "hair_hair_sporty_black_139",
+    "kind": "hair",
+    "slot": "hair",
+    "style": "sporty",
+    "color": "black",
+    "name": "High braided pony",
+    "prompt_en": "high black ponytail with tight braid detail",
+    "tags": [
+      "wardrobe-catalogue",
+      "hair",
+      "ponytail",
+      "braided",
+      "high",
+      "sporty"
+    ],
+    "img": "",
+    "thumb": ""
+  },
+  {
+    "id": "hair_hair_sporty_blonde_140",
+    "kind": "hair",
+    "slot": "hair",
+    "style": "sporty",
+    "color": "blonde",
+    "name": "Short pixie",
+    "prompt_en": "platinum blonde short pixie cut",
+    "tags": [
+      "wardrobe-catalogue",
+      "hair",
+      "pixie",
+      "blonde",
+      "short",
+      "sporty"
+    ],
+    "img": "",
+    "thumb": ""
+  },
+  {
+    "id": "hair_hair_streetwear_black_137",
+    "kind": "hair",
+    "slot": "hair",
+    "style": "streetwear",
+    "color": "black",
+    "name": "Box braids",
+    "prompt_en": "long black box braids past the shoulders",
+    "tags": [
+      "wardrobe-catalogue",
+      "hair",
+      "box braids",
+      "long hair",
+      "black",
+      "streetwear"
+    ],
+    "img": "",
+    "thumb": ""
+  },
+  {
+    "id": "hair_hair_streetwear_brown_138",
+    "kind": "hair",
+    "slot": "hair",
+    "style": "streetwear",
+    "color": "brown",
+    "name": "Curly shag",
+    "prompt_en": "medium-length curly brown shag with bangs",
+    "tags": [
+      "wardrobe-catalogue",
+      "hair",
+      "curly",
+      "shag",
+      "bangs",
+      "brown"
+    ],
+    "img": "",
+    "thumb": ""
+  },
+  {
+    "id": "hair_hair_vintage_black_147",
+    "kind": "hair",
+    "slot": "hair",
+    "style": "vintage",
+    "color": "black",
+    "name": "Vintage finger waves",
+    "prompt_en": "short black hair styled in vintage finger waves",
+    "tags": [
+      "wardrobe-catalogue",
+      "hair",
+      "finger waves",
+      "short hair",
+      "vintage",
+      "black"
+    ],
+    "img": "",
+    "thumb": ""
+  },
+  {
+    "id": "hair_hair_vintage_blonde_148",
+    "kind": "hair",
+    "slot": "hair",
+    "style": "vintage",
+    "color": "blonde",
+    "name": "Pin-up rolls",
+    "prompt_en": "blonde hair in 1940s victory roll style",
+    "tags": [
+      "wardrobe-catalogue",
+      "hair",
+      "blonde",
+      "victory roll",
+      "1940s",
+      "pin-up",
+      "vintage"
+    ],
+    "img": "",
+    "thumb": ""
+  }
+]

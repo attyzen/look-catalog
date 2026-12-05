@@ -1,0 +1,383 @@
+[
+  {
+    "id": "garment_accessory_bohemian_turquoise_113",
+    "kind": "garment",
+    "slot": "accessory",
+    "style": "bohemian",
+    "color": "turquoise",
+    "name": "Turquoise beaded necklace",
+    "prompt_en": "turquoise stone beaded long necklace",
+    "tags": [
+      "wardrobe-catalogue",
+      "accessory",
+      "necklace",
+      "beaded",
+      "turquoise",
+      "bohemian"
+    ],
+    "img": "",
+    "thumb": ""
+  },
+  {
+    "id": "garment_accessory_bohemian_wood_114",
+    "kind": "garment",
+    "slot": "accessory",
+    "style": "bohemian",
+    "color": "wood",
+    "name": "Wooden bangle stack",
+    "prompt_en": "stack of carved wooden bangles",
+    "tags": [
+      "wardrobe-catalogue",
+      "accessory",
+      "bangle",
+      "wooden",
+      "stack",
+      "bohemian"
+    ],
+    "img": "",
+    "thumb": ""
+  },
+  {
+    "id": "garment_accessory_casual_brown_107",
+    "kind": "garment",
+    "slot": "accessory",
+    "style": "casual",
+    "color": "brown",
+    "name": "Brown leather belt",
+    "prompt_en": "brown leather waist belt with brass buckle",
+    "tags": [
+      "wardrobe-catalogue",
+      "accessory",
+      "belt",
+      "leather",
+      "waist",
+      "brass"
+    ],
+    "img": "",
+    "thumb": ""
+  },
+  {
+    "id": "garment_accessory_elegant_gold_111",
+    "kind": "garment",
+    "slot": "accessory",
+    "style": "elegant",
+    "color": "gold",
+    "name": "Gold hoop earrings",
+    "prompt_en": "large gold hoop earrings",
+    "tags": [
+      "wardrobe-catalogue",
+      "accessory",
+      "earrings",
+      "gold",
+      "hoop",
+      "elegant"
+    ],
+    "img": "",
+    "thumb": ""
+  },
+  {
+    "id": "garment_accessory_elegant_pearl_112",
+    "kind": "garment",
+    "slot": "accessory",
+    "style": "elegant",
+    "color": "pearl",
+    "name": "Pearl strand necklace",
+    "prompt_en": "classic white pearl strand necklace",
+    "tags": [
+      "wardrobe-catalogue",
+      "accessory",
+      "necklace",
+      "pearl",
+      "strand",
+      "classic"
+    ],
+    "img": "",
+    "thumb": ""
+  },
+  {
+    "id": "garment_accessory_formal_black_108",
+    "kind": "garment",
+    "slot": "accessory",
+    "style": "formal",
+    "color": "black",
+    "name": "Black silk scarf",
+    "prompt_en": "black silk neck scarf",
+    "tags": [
+      "wardrobe-catalogue",
+      "accessory",
+      "scarf",
+      "silk",
+      "neck",
+      "black"
+    ],
+    "img": "",
+    "thumb": ""
+  },
+  {
+    "id": "garment_accessory_minimal_silver_118",
+    "kind": "garment",
+    "slot": "accessory",
+    "style": "minimal",
+    "color": "silver",
+    "name": "Thin silver ring set",
+    "prompt_en": "thin sterling silver stacking rings",
+    "tags": [
+      "wardrobe-catalogue",
+      "accessory",
+      "ring",
+      "stacking",
+      "silver",
+      "minimal"
+    ],
+    "img": "",
+    "thumb": ""
+  },
+  {
+    "id": "garment_accessory_party_crystal_122",
+    "kind": "garment",
+    "slot": "accessory",
+    "style": "party",
+    "color": "crystal",
+    "name": "Crystal clutch",
+    "prompt_en": "silver crystal evening clutch purse",
+    "tags": [
+      "wardrobe-catalogue",
+      "accessory",
+      "clutch",
+      "purse",
+      "evening",
+      "silver",
+      "crystal"
+    ],
+    "img": "",
+    "thumb": ""
+  },
+  {
+    "id": "garment_accessory_preppy_navy_110",
+    "kind": "garment",
+    "slot": "accessory",
+    "style": "preppy",
+    "color": "navy",
+    "name": "Navy striped tie",
+    "prompt_en": "navy and red striped silk necktie",
+    "tags": [
+      "wardrobe-catalogue",
+      "accessory",
+      "tie",
+      "striped",
+      "silk",
+      "navy",
+      "red"
+    ],
+    "img": "",
+    "thumb": ""
+  },
+  {
+    "id": "garment_accessory_romantic_rose_117",
+    "kind": "garment",
+    "slot": "accessory",
+    "style": "romantic",
+    "color": "rose",
+    "name": "Rose hair clip",
+    "prompt_en": "rose gold floral hair clip",
+    "tags": [
+      "wardrobe-catalogue",
+      "accessory",
+      "hair clip",
+      "rose",
+      "floral",
+      "wardrobe"
+    ],
+    "img": "",
+    "thumb": ""
+  },
+  {
+    "id": "garment_accessory_sporty_black_115",
+    "kind": "garment",
+    "slot": "accessory",
+    "style": "sporty",
+    "color": "black",
+    "name": "Black baseball cap",
+    "prompt_en": "black cotton baseball cap",
+    "tags": [
+      "wardrobe-catalogue",
+      "accessory",
+      "cap",
+      "baseball",
+      "black",
+      "cotton"
+    ],
+    "img": "",
+    "thumb": ""
+  },
+  {
+    "id": "garment_accessory_sporty_white_116",
+    "kind": "garment",
+    "slot": "accessory",
+    "style": "sporty",
+    "color": "white",
+    "name": "White visor",
+    "prompt_en": "white athletic sun visor",
+    "tags": [
+      "wardrobe-catalogue",
+      "accessory",
+      "visor",
+      "athletic",
+      "sun"
+    ],
+    "img": "",
+    "thumb": ""
+  },
+  {
+    "id": "garment_accessory_streetwear_silver_109",
+    "kind": "garment",
+    "slot": "accessory",
+    "style": "streetwear",
+    "color": "silver",
+    "name": "Chunky chain necklace",
+    "prompt_en": "silver chunky chain necklace",
+    "tags": [
+      "wardrobe-catalogue",
+      "accessory",
+      "necklace",
+      "chunky",
+      "chain",
+      "silver"
+    ],
+    "img": "",
+    "thumb": ""
+  },
+  {
+    "id": "garment_accessory_summer_straw_125",
+    "kind": "garment",
+    "slot": "accessory",
+    "style": "summer",
+    "color": "straw",
+    "name": "Straw sun hat",
+    "prompt_en": "wide-brim natural straw sun hat",
+    "tags": [
+      "wardrobe-catalogue",
+      "accessory",
+      "hat",
+      "sun",
+      "straw",
+      "summer"
+    ],
+    "img": "",
+    "thumb": ""
+  },
+  {
+    "id": "garment_accessory_summer_tortoise_126",
+    "kind": "garment",
+    "slot": "accessory",
+    "style": "summer",
+    "color": "tortoise",
+    "name": "Tortoise sunglasses",
+    "prompt_en": "tortoise shell cat-eye sunglasses",
+    "tags": [
+      "wardrobe-catalogue",
+      "accessory",
+      "sunglasses",
+      "cat-eye",
+      "tortoise",
+      "summer"
+    ],
+    "img": "",
+    "thumb": ""
+  },
+  {
+    "id": "garment_accessory_vintage_cameo_119",
+    "kind": "garment",
+    "slot": "accessory",
+    "style": "vintage",
+    "color": "cameo",
+    "name": "Cameo brooch",
+    "prompt_en": "ivory cameo brooch on gold pin",
+    "tags": [
+      "wardrobe-catalogue",
+      "accessory",
+      "brooch",
+      "cameo",
+      "pin",
+      "vintage"
+    ],
+    "img": "",
+    "thumb": ""
+  },
+  {
+    "id": "garment_accessory_winter_black_124",
+    "kind": "garment",
+    "slot": "accessory",
+    "style": "winter",
+    "color": "black",
+    "name": "Black leather gloves",
+    "prompt_en": "black leather touchscreen gloves",
+    "tags": [
+      "wardrobe-catalogue",
+      "accessory",
+      "gloves",
+      "leather",
+      "touchscreen",
+      "winter"
+    ],
+    "img": "",
+    "thumb": ""
+  },
+  {
+    "id": "garment_accessory_winter_gray_123",
+    "kind": "garment",
+    "slot": "accessory",
+    "style": "winter",
+    "color": "gray",
+    "name": "Gray wool scarf",
+    "prompt_en": "soft gray wool wrap scarf",
+    "tags": [
+      "wardrobe-catalogue",
+      "accessory",
+      "scarf",
+      "wool",
+      "gray",
+      "winter"
+    ],
+    "img": "",
+    "thumb": ""
+  },
+  {
+    "id": "garment_accessory_work_black_120",
+    "kind": "garment",
+    "slot": "accessory",
+    "style": "work",
+    "color": "black",
+    "name": "Black structured tote",
+    "prompt_en": "black structured leather tote handbag",
+    "tags": [
+      "wardrobe-catalogue",
+      "accessory",
+      "tote",
+      "handbag",
+      "leather",
+      "structured"
+    ],
+    "img": "",
+    "thumb": ""
+  },
+  {
+    "id": "garment_accessory_work_tan_121",
+    "kind": "garment",
+    "slot": "accessory",
+    "style": "work",
+    "color": "tan",
+    "name": "Tan crossbody bag",
+    "prompt_en": "tan leather crossbody satchel bag",
+    "tags": [
+      "wardrobe-catalogue",
+      "accessory",
+      "crossbody",
+      "bag",
+      "satchel",
+      "leather"
+    ],
+    "img": "",
+    "thumb": ""
+  }
+]

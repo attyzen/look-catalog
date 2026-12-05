@@ -1,0 +1,404 @@
+[
+  {
+    "id": "garment_outer_bohemian_brown_079",
+    "kind": "garment",
+    "slot": "outer",
+    "style": "bohemian",
+    "color": "brown",
+    "name": "Brown fringed vest",
+    "prompt_en": "brown suede fringed vest",
+    "tags": [
+      "wardrobe-catalogue",
+      "outer",
+      "vest",
+      "fringed",
+      "suede",
+      "brown",
+      "bohemian"
+    ],
+    "img": "",
+    "thumb": ""
+  },
+  {
+    "id": "garment_outer_bohemian_pattern_080",
+    "kind": "garment",
+    "slot": "outer",
+    "style": "bohemian",
+    "color": "pattern",
+    "name": "Patchwork cardigan",
+    "prompt_en": "colorful patchwork knit long cardigan",
+    "tags": [
+      "wardrobe-catalogue",
+      "outer",
+      "cardigan",
+      "patchwork",
+      "knit",
+      "bohemian",
+      "outerwear"
+    ],
+    "img": "",
+    "thumb": ""
+  },
+  {
+    "id": "garment_outer_casual_black_068",
+    "kind": "garment",
+    "slot": "outer",
+    "style": "casual",
+    "color": "black",
+    "name": "Black moto jacket",
+    "prompt_en": "black faux-leather moto jacket with silver zips",
+    "tags": [
+      "wardrobe-catalogue",
+      "outer",
+      "jacket",
+      "moto",
+      "faux-leather",
+      "outerwear",
+      "black",
+      "silver"
+    ],
+    "img": "",
+    "thumb": ""
+  },
+  {
+    "id": "garment_outer_casual_denim_067",
+    "kind": "garment",
+    "slot": "outer",
+    "style": "casual",
+    "color": "denim",
+    "name": "Classic denim jacket",
+    "prompt_en": "medium wash denim trucker jacket",
+    "tags": [
+      "wardrobe-catalogue",
+      "outer",
+      "denim",
+      "jacket",
+      "trucker",
+      "wardrobe"
+    ],
+    "img": "",
+    "thumb": ""
+  },
+  {
+    "id": "garment_outer_elegant_black_077",
+    "kind": "garment",
+    "slot": "outer",
+    "style": "elegant",
+    "color": "black",
+    "name": "Black cape coat",
+    "prompt_en": "black wool cape-style coat",
+    "tags": [
+      "wardrobe-catalogue",
+      "outer",
+      "cape",
+      "coat",
+      "wool",
+      "black",
+      "wardrobe"
+    ],
+    "img": "",
+    "thumb": ""
+  },
+  {
+    "id": "garment_outer_elegant_cream_078",
+    "kind": "garment",
+    "slot": "outer",
+    "style": "elegant",
+    "color": "cream",
+    "name": "Cream faux fur",
+    "prompt_en": "cream faux-fur collar wrap coat",
+    "tags": [
+      "wardrobe-catalogue",
+      "outer",
+      "garment",
+      "faux fur",
+      "coat",
+      "wrap",
+      "outerwear"
+    ],
+    "img": "",
+    "thumb": ""
+  },
+  {
+    "id": "garment_outer_formal_gray_070",
+    "kind": "garment",
+    "slot": "outer",
+    "style": "formal",
+    "color": "gray",
+    "name": "Gray wool coat",
+    "prompt_en": "charcoal gray knee-length wool overcoat",
+    "tags": [
+      "wardrobe-catalogue",
+      "outer",
+      "coat",
+      "wool",
+      "overcoat",
+      "gray",
+      "wardrobe"
+    ],
+    "img": "",
+    "thumb": ""
+  },
+  {
+    "id": "garment_outer_formal_navy_069",
+    "kind": "garment",
+    "slot": "outer",
+    "style": "formal",
+    "color": "navy",
+    "name": "Navy blazer",
+    "prompt_en": "navy tailored single-breasted blazer",
+    "tags": [
+      "wardrobe-catalogue",
+      "outer",
+      "blazer",
+      "navy",
+      "tailored",
+      "outerwear",
+      "wardrobe"
+    ],
+    "img": "",
+    "thumb": ""
+  },
+  {
+    "id": "garment_outer_minimal_black_083",
+    "kind": "garment",
+    "slot": "outer",
+    "style": "minimal",
+    "color": "black",
+    "name": "Black long coat",
+    "prompt_en": "black minimalist long wool coat",
+    "tags": [
+      "wardrobe-catalogue",
+      "outer",
+      "wardrobe",
+      "catalogue",
+      "coat",
+      "minimal"
+    ],
+    "img": "",
+    "thumb": ""
+  },
+  {
+    "id": "garment_outer_preppy_camel_073",
+    "kind": "garment",
+    "slot": "outer",
+    "style": "preppy",
+    "color": "camel",
+    "name": "Camel trench coat",
+    "prompt_en": "camel classic double-breasted trench coat",
+    "tags": [
+      "wardrobe-catalogue",
+      "outer",
+      "trench",
+      "coat",
+      "camel",
+      "outerwear",
+      "classic"
+    ],
+    "img": "",
+    "thumb": ""
+  },
+  {
+    "id": "garment_outer_preppy_navy_074",
+    "kind": "garment",
+    "slot": "outer",
+    "style": "preppy",
+    "color": "navy",
+    "name": "Navy pea coat",
+    "prompt_en": "navy wool pea coat with gold buttons",
+    "tags": [
+      "wardrobe-catalogue",
+      "outer",
+      "coat",
+      "navy",
+      "pea",
+      "wool",
+      "gold",
+      "outerwear"
+    ],
+    "img": "",
+    "thumb": ""
+  },
+  {
+    "id": "garment_outer_rain_yellow_085",
+    "kind": "garment",
+    "slot": "outer",
+    "style": "rain",
+    "color": "yellow",
+    "name": "Yellow raincoat",
+    "prompt_en": "bright yellow hooded waterproof raincoat",
+    "tags": [
+      "wardrobe-catalogue",
+      "outer",
+      "raincoat",
+      "yellow",
+      "hooded",
+      "waterproof",
+      "outerwear"
+    ],
+    "img": "",
+    "thumb": ""
+  },
+  {
+    "id": "garment_outer_romantic_blush_084",
+    "kind": "garment",
+    "slot": "outer",
+    "style": "romantic",
+    "color": "blush",
+    "name": "Blush tweed jacket",
+    "prompt_en": "blush pink textured tweed jacket",
+    "tags": [
+      "wardrobe-catalogue",
+      "outer",
+      "jacket",
+      "tweed",
+      "blush",
+      "pink",
+      "outerwear",
+      "romantic"
+    ],
+    "img": "",
+    "thumb": ""
+  },
+  {
+    "id": "garment_outer_sporty_red_075",
+    "kind": "garment",
+    "slot": "outer",
+    "style": "sporty",
+    "color": "red",
+    "name": "Red windbreaker",
+    "prompt_en": "red lightweight zip windbreaker",
+    "tags": [
+      "wardrobe-catalogue",
+      "outer",
+      "windbreaker",
+      "red",
+      "lightweight",
+      "zip",
+      "outerwear"
+    ],
+    "img": "",
+    "thumb": ""
+  },
+  {
+    "id": "garment_outer_sporty_white_076",
+    "kind": "garment",
+    "slot": "outer",
+    "style": "sporty",
+    "color": "white",
+    "name": "White track jacket",
+    "prompt_en": "white athletic track jacket with stripes",
+    "tags": [
+      "wardrobe-catalogue",
+      "outer",
+      "track",
+      "jacket",
+      "athletic",
+      "white",
+      "outerwear"
+    ],
+    "img": "",
+    "thumb": ""
+  },
+  {
+    "id": "garment_outer_streetwear_black_072",
+    "kind": "garment",
+    "slot": "outer",
+    "style": "streetwear",
+    "color": "black",
+    "name": "Black bomber",
+    "prompt_en": "black satin bomber jacket with rib cuffs",
+    "tags": [
+      "wardrobe-catalogue",
+      "outer",
+      "bomber",
+      "jacket",
+      "satin",
+      "rib",
+      "cuffs",
+      "outerwear"
+    ],
+    "img": "",
+    "thumb": ""
+  },
+  {
+    "id": "garment_outer_streetwear_olive_071",
+    "kind": "garment",
+    "slot": "outer",
+    "style": "streetwear",
+    "color": "olive",
+    "name": "Olive parka",
+    "prompt_en": "olive green hooded parka with fur trim",
+    "tags": [
+      "wardrobe-catalogue",
+      "outer",
+      "parka",
+      "hooded",
+      "fur trim",
+      "outerwear",
+      "olive"
+    ],
+    "img": "",
+    "thumb": ""
+  },
+  {
+    "id": "garment_outer_vintage_plaid_082",
+    "kind": "garment",
+    "slot": "outer",
+    "style": "vintage",
+    "color": "plaid",
+    "name": "Plaid shacket",
+    "prompt_en": "red plaid flannel shacket",
+    "tags": [
+      "wardrobe-catalogue",
+      "outer",
+      "plaid",
+      "shacket",
+      "flannel",
+      "outerwear",
+      "vintage"
+    ],
+    "img": "",
+    "thumb": ""
+  },
+  {
+    "id": "garment_outer_winter_burgundy_086",
+    "kind": "garment",
+    "slot": "outer",
+    "style": "winter",
+    "color": "burgundy",
+    "name": "Burgundy puffer",
+    "prompt_en": "burgundy quilted long puffer coat",
+    "tags": [
+      "wardrobe-catalogue",
+      "outer",
+      "puffer",
+      "coat",
+      "burgundy",
+      "winter",
+      "outerwear"
+    ],
+    "img": "",
+    "thumb": ""
+  },
+  {
+    "id": "garment_outer_workwear_tan_081",
+    "kind": "garment",
+    "slot": "outer",
+    "style": "workwear",
+    "color": "tan",
+    "name": "Tan chore coat",
+    "prompt_en": "tan canvas chore coat with patch pockets",
+    "tags": [
+      "wardrobe-catalogue",
+      "outer",
+      "chore coat",
+      "canvas",
+      "patch pockets",
+      "outerwear",
+      "tan"
+    ],
+    "img": "",
+    "thumb": ""
+  }
+]
